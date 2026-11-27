@@ -1,3 +1,3 @@
 export default {
-  logoUrl: "https://property-showflat.com/favicon.ico"
+  logoUrl: "https://property-showflat.com/favicon.svg"
 };

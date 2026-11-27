@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title>Editorial coastal atmosphere reference</title>
+  <desc>以海岸弧線、城市網格及砂岩色點綴構成的氛圍參考圖</desc>
+  <rect width="1200" height="800" fill="#19353a"/>
+  <path d="M0 560c210-170 342 56 557-86 205-136 329-31 643-205v531H0Z" fill="#4e7d80" opacity=".8"/>
+  <path d="M0 630c210-170 342 56 557-86 205-136 329-31 643-205" fill="none" stroke="#e8d7bd" stroke-width="3" opacity=".7"/>
+  <g fill="none" stroke="#91b9b7" stroke-width="2" opacity=".34">
+    <path d="M108 90v360M228 90v360M348 90v360M468 90v360M588 90v360M708 90v360M828 90v360M948 90v360M1068 90v360"/>
+    <path d="M58 150h1084M58 250h1084M58 350h1084M58 450h1084"/>
+  </g>
+  <circle cx="910" cy="200" r="78" fill="none" stroke="#e8d7bd" stroke-width="2" opacity=".8"/>
+  <path d="M869 200h82M910 159v82" stroke="#e8d7bd" stroke-width="2" opacity=".8"/>
+</svg>

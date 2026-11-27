@@ -1,0 +1,13 @@
+{
+  "name": "Property Hero｜香港一手新盤",
+  "short_name": "Property Hero",
+  "description": "整理香港一手新盤資料及預約參觀安排。",
+  "lang": "zh-Hant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e9",
+  "theme_color": "#19353a",
+  "icons": [
+    {"src":"/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
