@@ -1,18 +1,27 @@
 import './styles.css';
 
-const imageBase = '/manus-storage/async-images/ZUxN1N4wTVnvzTZ4i0hzEq/';
+const realAssets = {
+  exterior: '/assets/la-mirabelle-exterior.jpg',
+  interior: '/assets/la-mirabelle-interior.jpg',
+  pool: '/assets/la-mirabelle-pool.jpg',
+  showflat: '/assets/la-mirabelle-showflat.jpeg'
+};
 const whatsappNumber = '85253241737';
 const whatsappDefault = '你好! 我想查詢海瑅灣 I LA MIRABELLE，並預約參觀示範單位。';
 
 const app = document.querySelector('#app');
 
 function renderDetail() {
+  document.title = '海瑅灣 I LA MIRABELLE｜Property Hero';
+  document.querySelector('meta[name="description"]')?.setAttribute('content', '海瑅灣 I LA MIRABELLE｜Property Hero 新盤項目頁。康城站上蓋臨海住宅，一房至四房，實用約323–1,716呎。');
+  document.querySelector('meta[property="og:title"]')?.setAttribute('content', '海瑅灣 I LA MIRABELLE｜Property Hero');
+  document.querySelector('link[rel="canonical"]')?.setAttribute('href', 'https://property-showflat.com/la-mirabelle');
 app.innerHTML = `
   <header class="site-header" data-header>
     <div class="nav-wrap">
       <a class="brand" href="#top" aria-label="返回海瑅灣 I 首頁">
-        <span class="brand-mark">I</span>
-        <span class="brand-copy"><strong>海瑅灣 I</strong><small>LA MIRABELLE</small></span>
+        <span class="brand-mark">H</span>
+        <span class="brand-copy"><strong>PROPERTY HERO</strong><small>NEW LAUNCHES</small></span>
       </a>
       <nav class="main-nav" aria-label="主要導航">
         <a href="/projects">項目索引</a>
@@ -41,7 +50,7 @@ app.innerHTML = `
             <div class="hero-fact"><strong>323–1,716 呎</strong><span>實用面積</span></div>
             <div class="hero-fact"><strong>康城站上蓋</strong><span>港鐵直達</span></div>
           </div>
-          <p class="project-code">項目編號：資料待提供</p>
+          <p class="project-code">項目編號：資料待提供 · 首圖：公開圖片／僅供參考</p>
         </div>
       </div>
       <div class="hero-scroll" aria-hidden="true">向下探索</div>
@@ -93,8 +102,8 @@ app.innerHTML = `
     <section class="section image-story" aria-labelledby="life-title">
       <div class="section-inner image-story-layout">
         <div class="image-frame reveal">
-          <img src="${imageBase}image-2.webp" alt="臨海園景及海岸生活想像" loading="lazy" />
-          <div class="image-caption"><strong>把海岸，留在日常</strong><span>THE COASTAL ROUTE</span></div>
+          <img src="${realAssets.interior}" alt="海瑅灣 I 公開室內圖片，僅供參考" loading="lazy" />
+          <div class="image-caption"><strong>公開圖片 · 僅供參考</strong><span>PRIVATE LIVING</span></div>
         </div>
         <div class="image-story-copy reveal">
           <p class="section-kicker">A quieter horizon</p>
@@ -112,9 +121,9 @@ app.innerHTML = `
           <p class="section-lead">五大主題會所，由 CCD 及 BLINK DESIGN GROUP 打造。從水面、光線到運動節奏，讓日常擁有一個真正屬於自己的場景。</p>
         </div>
         <div class="gallery-grid">
-          <button class="gallery-card reveal" type="button" data-lightbox="${imageBase}image-3.webp" data-caption="50M Infinity Pool · 50米臨海無邊際泳池"><img src="${imageBase}image-3.webp" alt="50米臨海無邊際泳池" loading="lazy" /><span class="gallery-card-copy"><strong>50M Infinity Pool</strong><span>↗</span></span></button>
-          <button class="gallery-card reveal" type="button" data-lightbox="${imageBase}image-4.webp" data-caption="Private Living · 住戶生活空間"><img src="${imageBase}image-4.webp" alt="住戶生活空間" loading="lazy" /><span class="gallery-card-copy"><strong>Private Living</strong><span>↗</span></span></button>
-          <button class="gallery-card reveal" type="button" data-lightbox="${imageBase}image-1.webp" data-caption="The Coastal Address · 臨海生活場景"><img src="${imageBase}image-1.webp" alt="臨海住宅建築夜景" loading="lazy" /><span class="gallery-card-copy"><strong>The Coastal Address</strong><span>↗</span></span></button>
+          <button class="gallery-card reveal" type="button" data-lightbox="${realAssets.pool}" data-caption="公開圖片 · 會所及泳池視覺，僅供參考"><img src="${realAssets.pool}" alt="海瑅灣 I 公開泳池圖片，僅供參考" loading="lazy" /><span class="gallery-card-copy"><strong>Club / 參考圖</strong><span>↗</span></span></button>
+          <button class="gallery-card reveal" type="button" data-lightbox="${realAssets.showflat}" data-caption="公開圖片 · 示範單位室內，僅供參考"><img src="${realAssets.showflat}" alt="海瑅灣 I 示範單位公開圖片，僅供參考" loading="lazy" /><span class="gallery-card-copy"><strong>Showflat / 參考圖</strong><span>↗</span></span></button>
+          <button class="gallery-card reveal" type="button" data-lightbox="${realAssets.exterior}" data-caption="公開圖片 · 外觀／工程現況，僅供參考"><img src="${realAssets.exterior}" alt="海瑅灣 I 外觀公開圖片，僅供參考" loading="lazy" /><span class="gallery-card-copy"><strong>Exterior / 參考圖</strong><span>↗</span></span></button>
         </div>
         <p class="gallery-hint">點擊圖片，放大瀏覽生活場景</p>
       </div>
@@ -147,7 +156,7 @@ app.innerHTML = `
   <footer class="site-footer">
     <div class="section-inner">
       <div class="footer-top">
-        <div class="brand footer-brand"><span class="brand-mark">I</span><span class="brand-copy"><strong>海瑅灣 I</strong><small>LA MIRABELLE</small></span></div>
+        <div class="brand footer-brand"><span class="brand-mark">H</span><span class="brand-copy"><strong>PROPERTY HERO</strong><small>NEW LAUNCHES</small></span></div>
         <p class="footer-note">本頁並非任何發展項目的官方網站。圖片及資料僅供參考，一切詳情以發展商最新公布及售樓說明書為準。準買家應自行核實資料，並在作出決定前尋求專業意見。</p>
       </div>
       <div class="footer-bottom"><span>© 2026 LA MIRABELLE ENQUIRY PAGE</span><nav><a href="/projects">全港新盤索引</a><a href="#top">返回頂部 ↑</a><a href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappDefault)}" target="_blank" rel="noreferrer">WhatsApp ↗</a></nav></div>
@@ -233,27 +242,27 @@ reserveForm.addEventListener('submit', (event) => {
 }
 
 function renderHub() {
-  document.title = '香港一手新盤一覽｜Property Showflat';
+  document.title = '香港一手新盤一覽｜Property Hero';
   document.querySelector('meta[name="description"]')?.setAttribute('content', '瀏覽港島、九龍及新界一手新盤，按地區了解項目資料、物業編號及預約參觀安排。');
-  document.querySelector('meta[property="og:title"]')?.setAttribute('content', '香港一手新盤一覽｜Property Showflat');
+  document.querySelector('meta[property="og:title"]')?.setAttribute('content', '香港一手新盤一覽｜Property Hero');
   document.querySelector('meta[property="og:description"]')?.setAttribute('content', '按地區瀏覽香港一手新盤，了解項目資料、物業編號及預約參觀安排。');
   document.querySelector('link[rel="canonical"]')?.setAttribute('href', 'https://property-showflat.com/projects');
   app.innerHTML = `
     <header class="site-header is-scrolled" data-header>
       <div class="nav-wrap">
-        <a class="brand" href="/" aria-label="返回海瑅灣 I 首頁"><span class="brand-mark">P</span><span class="brand-copy"><strong>PROPERTY</strong><small>SHOWFLAT DIRECTORY</small></span></a>
+        <a class="brand" href="/" aria-label="返回 Property Hero 主頁"><span class="brand-mark">H</span><span class="brand-copy"><strong>PROPERTY HERO</strong><small>NEW LAUNCH DIRECTORY</small></span></a>
         <nav class="main-nav" aria-label="主要導航"><a class="is-active" href="/projects">全港新盤</a><a href="#districts">按地區瀏覽</a><a href="#contact">聯絡</a></nav>
         <a class="nav-cta" href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent('你好! 我想了解香港一手新盤，請提供最新項目及預約安排。')}" target="_blank" rel="noreferrer">WhatsApp 查詢 <span>↗</span></a>
       </div>
     </header>
     <main class="hub-main">
       <section class="hub-hero"><div class="section-inner hub-hero-inner"><div class="hub-copy"><p class="section-kicker">Hong Kong New Launch Directory</p><h1>搵到適合你嘅<br><em>下一個家。</em></h1><p>由港島、九龍到新界，按地區瀏覽一手新盤，了解項目資料、戶型重點及預約參觀安排。</p><div class="hub-actions"><a class="button button-dark" href="#districts">開始瀏覽項目 <span class="button-arrow">↓</span></a><a class="link-arrow" href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent('你好! 我想按地區了解香港一手新盤，請協助推薦項目。')}" target="_blank" rel="noreferrer">直接向我們查詢 <span>↗</span></a></div></div><div class="hub-orbit" aria-hidden="true"><span>HK<br>NEW<br>LAUNCHES</span></div></div></section>
-      <section class="trust-strip"><div class="section-inner trust-inner"><span>Property Showflat</span><span>一手新盤資料及參觀安排</span><span>非發展商官方網站 · 資料以最新公布為準</span><span>WhatsApp +852 5324 1737</span></div></section>
+      <section class="trust-strip"><div class="section-inner trust-inner"><span>Property Hero</span><span>一手新盤資料及參觀安排</span><span>非發展商官方網站 · 資料以最新公布為準</span><span>WhatsApp +852 5324 1737</span></div></section>
       <section class="section directory-section" id="districts" aria-labelledby="directory-title"><div class="section-inner"><div class="directory-heading"><div><p class="section-kicker">Browse by district</p><h2 class="section-title" id="directory-title">全港新盤<br><em>按地區瀏覽。</em></h2></div><p class="section-lead">先由地段開始，再深入了解每個項目。每張卡片都保留項目編號欄位，方便日後接入你的項目資料庫。</p></div>
         <div class="district-map"><div class="map-label map-label-hk">港島</div><div class="map-label map-label-kln">九龍</div><div class="map-label map-label-nt">新界</div><div class="map-line line-one"></div><div class="map-line line-two"></div><div class="map-line line-three"></div><div class="map-pin pin-hk"></div><div class="map-pin pin-kln"></div><div class="map-pin pin-nt"></div><span class="map-caption">DISTRICT GUIDE / HONG KONG</span></div>
         <div class="hub-filters" role="tablist" aria-label="地區篩選"><button class="hub-filter is-active" type="button" data-filter="all">全部項目</button><button class="hub-filter" type="button" data-filter="港島">港島</button><button class="hub-filter" type="button" data-filter="九龍">九龍</button><button class="hub-filter" type="button" data-filter="新界">新界</button><button class="hub-filter" type="button" data-filter="資料待更新">資料待更新</button></div>
         <div class="project-grid" id="project-grid">
-          <a class="project-card project-card-featured" href="/la-mirabelle" data-district="新界"><div class="project-card-image"><img src="${imageBase}image-1.webp" alt="海瑅灣 I LA MIRABELLE 臨海住宅" loading="lazy" /><span class="project-card-index">01</span></div><div class="project-card-body"><div class="project-card-meta"><span>新界 · 將軍澳</span><small>項目編號：資料待提供</small></div><h3>海瑅灣 I <em>LA MIRABELLE</em></h3><p>康城站上蓋 · 臨海住宅</p><span class="card-link">查看項目 ↗</span></div></a>
+          <a class="project-card project-card-featured" href="/la-mirabelle" data-district="新界"><div class="project-card-image"><img src="${realAssets.exterior}" alt="海瑅灣 I 外觀公開圖片，僅供參考" loading="lazy" /><span class="project-card-index">01</span></div><div class="project-card-body"><div class="project-card-meta"><span>新界 · 將軍澳</span><small>項目編號：資料待提供</small></div><h3>海瑅灣 I <em>LA MIRABELLE</em></h3><p>康城站上蓋 · 圖片僅供參考</p><span class="card-link">查看項目 ↗</span></div></a>
           <article class="project-card" data-district="九龍"><div class="project-card-image"><div class="image-placeholder">THE ATLAS</div><span class="project-card-index">02</span></div><div class="project-card-body"><div class="project-card-meta"><span>九龍 · 油塘</span><small>項目編號：資料待提供</small></div><h3>擎海 <em>THE ATLAS</em></h3><p>項目詳情即將更新</p><a class="card-link" href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent('你好! 我想查詢擎海 THE ATLAS，請提供項目資料及預約安排。')}" target="_blank" rel="noreferrer">WhatsApp 查詢 ↗</a></div></article>
           <article class="project-card" data-district="新界"><div class="project-card-image"><div class="image-placeholder">SIERRA SEA</div><span class="project-card-index">03</span></div><div class="project-card-body"><div class="project-card-meta"><span>新界 · 西沙</span><small>項目編號：資料待提供</small></div><h3>西沙 <em>SIERRA SEA</em></h3><p>項目詳情即將更新</p><a class="card-link" href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent('你好! 我想查詢西沙 SIERRA SEA，請提供項目資料及預約安排。')}" target="_blank" rel="noreferrer">WhatsApp 查詢 ↗</a></div></article>
           <article class="project-card" data-district="資料待更新"><div class="project-card-image"><div class="image-placeholder">CHESTER II</div><span class="project-card-index">04</span></div><div class="project-card-body"><div class="project-card-meta"><span>地區待更新</span><small>項目編號：資料待提供</small></div><h3>映匯 <em>CHESTER II</em></h3><p>項目詳情即將更新</p><a class="card-link" href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent('你好! 我想查詢映匯 CHESTER II，請提供項目資料及預約安排。')}" target="_blank" rel="noreferrer">WhatsApp 查詢 ↗</a></div></article>
@@ -263,7 +272,7 @@ function renderHub() {
       </div></section>
       <section class="section hub-contact" id="contact"><div class="section-inner hub-contact-inner"><div><p class="section-kicker">Need a shortlist?</p><h2 class="section-title">講你想住邊區，<br><em>我哋幫你由地段開始篩。</em></h2></div><a class="button button-primary" href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent('你好! 我想按地區了解香港一手新盤，請協助推薦。')}" target="_blank" rel="noreferrer">WhatsApp 查詢 <span class="button-arrow">↗</span></a></div></section>
     </main>
-    <footer class="site-footer"><div class="section-inner"><div class="footer-top"><div class="brand footer-brand"><span class="brand-mark">P</span><span class="brand-copy"><strong>PROPERTY</strong><small>SHOWFLAT DIRECTORY</small></span></div><p class="footer-note">本網站並非任何發展項目的官方網站。各項目資料、物業編號及銷售安排以發展商最新公布為準；部分項目資料仍待更新，歡迎透過 WhatsApp 查詢。</p></div><div class="footer-bottom"><span>© 2026 PROPERTY SHOWFLAT DIRECTORY</span><nav><a href="#top">返回頂部 ↑</a><a href="https://wa.me/${whatsappNumber}" target="_blank" rel="noreferrer">+852 5324 1737 ↗</a></nav></div></div></footer>
+    <footer class="site-footer"><div class="section-inner"><div class="footer-top"><div class="brand footer-brand"><span class="brand-mark">H</span><span class="brand-copy"><strong>PROPERTY HERO</strong><small>NEW LAUNCH DIRECTORY</small></span></div><p class="footer-note">本網站並非任何發展項目的官方網站。各項目資料、物業編號及銷售安排以發展商最新公布為準；部分項目資料仍待更新，歡迎透過 WhatsApp 查詢。</p></div><div class="footer-bottom"><span>© 2026 PROPERTY HERO</span><nav><a href="#top">返回頂部 ↑</a><a href="https://wa.me/${whatsappNumber}" target="_blank" rel="noreferrer">+852 5324 1737 ↗</a></nav></div></div></footer>
     <a class="whatsapp-float" href="https://wa.me/${whatsappNumber}?text=${encodeURIComponent('你好! 我想了解香港一手新盤，請按地區推薦項目。')}" target="_blank" rel="noreferrer" aria-label="透過 WhatsApp 查詢">WhatsApp 查詢 <span>↗</span></a>
   `;
   const filters = document.querySelectorAll('.hub-filter');
@@ -271,4 +280,4 @@ function renderHub() {
   filters.forEach((filter) => filter.addEventListener('click', () => { filters.forEach((item) => item.classList.remove('is-active')); filter.classList.add('is-active'); const value = filter.dataset.filter; cards.forEach((card) => { card.hidden = value !== 'all' && card.dataset.district !== value; }); }));
 }
 
-if (window.location.pathname.startsWith('/projects')) renderHub(); else renderDetail();
+if (window.location.pathname === '/' || window.location.pathname.startsWith('/projects')) renderHub(); else renderDetail();
