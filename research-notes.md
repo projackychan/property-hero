@@ -1,26 +1,38 @@
-# 研究及素材記錄
 
-## 項目資料交叉核對
 
-海瑅灣 I 的廣告／公開物業編號為 `P000001226`，由美聯物業及香港置業公開一手新盤頁面交叉核對；中原頁面的 `2457` 是中原自家 Ref no.，不採用作 Property Hero 物業編號。
+## 第二輪官方素材及圖片 provenance（2026-11-28）
 
-已核對的項目資料包括：將軍澳康城路 1 號、兩座樓宇、約 1,266 個單位、實用面積約 323 至 1,716 平方呎、一房至四房，以及發展商指定網站列出的估計關鍵日期 2027 年 6 月 30 日。價格、銷售狀態、付款計劃及可售單位屬變動資料，網站只保留「以最新官方資料及售樓說明書為準」的提示。
+### 官方項目資料及影像聲明
 
-來源：
-- https://www.lamirabelle.hk/en/LM1/sales-info/price-list/
-- https://www.midland.com.hk/zh-hk/new-property/%E4%B9%9D%E9%BE%8D-%E5%BA%B7%E5%9F%8E-%E6%97%A5%E5%87%BA%E5%BA%B7%E5%9F%8E-%E6%B5%B7%E7%91%85%E7%81%A3I-P000001226
-- https://www.hkp.com.hk/zh-hk/new-property/%E4%B9%9D%E9%BE%8D-%E6%B5%B7%E7%91%85%E7%81%A3-I-P000001226
+- 官方英文項目頁：`https://www.lamirabelle.hk/en/LM1/`；核對 LA MIRABELLE I 為 LOHAS PARK Phase XIIIB，地址為 No. 1 Lohas Park Road／康城路 1 號，官方估計關鍵日期為 2027 年 6 月 30 日。
+- 官方網站明確聲明照片、圖像、繪圖及素描只代表畫家想像，可能未按比例或經電腦修飾，不能當作實景或合約承諾。
+- 已將官方素材保存至 `public/assets/official/`：`la-mirabelle-official-kv.webp`（1920×1920）、`la-mirabelle-official-horizontal.webp`（1920×801）、`la-mirabelle-official-vertical.webp`（1080×1920）。用途為「官方網站宣傳視覺／畫家想像／非實景」；桌面及手機 hero 使用不同 art direction。
+- `official-og.png` 實際回傳 HTML 而非圖片，列入淘汰清單，不引用於網站。
 
-明翹峯的廣告／公開物業編號為 `E000019788`，由美聯物業及香港置業頁面交叉核對；中原頁面的 `2534` 是中原自家 Ref no.，不採用作 Property Hero 物業編號。
+### 項目數據交叉核對
 
-## 圖片用途及來源
+- Kerry Properties 頁面 `https://www.kerryprops.com/en/property-details/153/la-mirabelle?type=2&limit=10` 的 2,550 伙是 LA MIRABELLE I 及 II 合計數字，不套用到 I 期單獨頁面。
+- 28Hse 海瑅灣 I 頁面 `https://www.28hse.com/new-properties/%E6%B5%B7%E7%91%85%E7%81%A3-i` 顯示海瑅灣 I 約 1,266 伙，實用面積約 323–1,716 平方呎，戶型由一房至四房。
+- 28Hse 圖說確認公開素材用途：首圖／地盤入口／模型／會所模型／會所介紹／項目外康城路；其中現有 `la-mirabelle-exterior.jpg` 與海瑅灣 I T1、T2 施工中公開相片一致，含 28Hse 水印，只標示「公開現場相片／施工中」，不可寫成落成實景。
+- 香港經濟日報報道及圖片 `https://ps.hket.com/article/4096758/%E5%BA%B7%E5%9F%8E%E7%AB%99%E4%B8%8A%E8%93%8B%E5%A3%93%E8%BB%B8%E7%8E%8B%E8%80%85%E7%99%BB%E5%A0%B4%20%E6%B5%B7%E7%91%85%E7%81%A3%20LA%20MIRABELLE%20%E8%87%A8%E6%B5%B7%E5%9C%B0%E6%A8%99%E7%9B%B4%E6%93%8A%E6%AE%BF%E5%A0%82%E7%B4%9A%E6%9C%83%E6%89%80%E5%8F%8A%E7%A4%BA%E7%AF%84%E5%96%AE%E4%BD%8D` 將相關圖片描述為海瑅灣示範單位及會所／模型展示；現有 `la-mirabelle-interior.jpg` 與示範單位影像高度相近，標示「公開示範單位圖片／僅供參考」。
+- HKT 報道提及 775 平方呎三房示範單位、452／599 平方呎兩房示範單位，以及 50 米戶外無邊際泳池及 25 米室內恆溫泳池；因資料可能涵蓋 I、II 合計項目，網站不把會所數據寫成 I 期獨有事實。
 
-- `public/assets/la-mirabelle-exterior.jpg`、`la-mirabelle-interior.jpg`、`la-mirabelle-pool.jpg`、`la-mirabelle-showflat.jpeg`：沿用專案原有公開項目素材；網站統一以「公開圖片／僅供參考」標示，不描述為最終實景、官方效果圖或已取得商業授權。
-- `public/assets/mount-grand-reference.jpg`：沿用原有中原地產明翹峯項目頁公開圖片；來源頁面：https://hk.centanet.com/info/en/new-property/NORTH-POINT/MOUNT-GRAND/2534。網站標示「公開圖片／僅供參考」。
-- `public/assets/references/tko-waterfront-night.jpg`：公開圖片，來源為 Canon Hong Kong「Discover the Everyday Night Views at Tseung Kwan O Waterfront Park」，https://www.canon.com.hk/en/club/article/itemDetail.do?itemId=10425&page=1。只作將軍澳海濱地段氛圍參考，不代表海瑅灣 I 實景。
-- `public/assets/references/tko-daylight.jpg`：公開圖片，來源頁面為「Wandering Hong Kong. Tseung Kwan O. March 2025」，https://igorf9c.substack.com/p/wandering-hong-kong-tseung-kwan-o。只作社區氛圍參考，不代表海瑅灣 I 實景。
-- `public/assets/references/lohas-park-aerial.jpg`：公開圖片，來源為美聯物業公開康城項目內容，https://www.midland.com.hk/zh-hk/new-property/%E4%B9%9D%E9%BE%8D-%E5%BA%B7%E5%9F%8E-%E6%97%A5%E5%87%BA%E5%BA%B7%E5%9F%8E-Seasons-Place-P000001223。只作住宅與海岸線的公開參考圖，不代表個別項目實景。
-- `public/assets/references/city-edge.jpg`：公開圖片，來源為 Shroffed「Tseung Kwan O Development: Promote sustainable living or affect its neighbourhood?」，https://shroffed.com/2024/04/29/tseung-kwan-o-development-promote-sustainable-living-or-affect-its-neighbourhood/。只作城市邊緣氛圍參考。
-- `public/assets/references/editorial-coastal.svg`：網站自製抽象氛圍圖，專門避免在未核實項目使用錯誤實景相片；畫面標示為「氛圍參考圖」。
+### 現有素材用途決定
 
-所有公開圖片在頁面 caption、圖片 badge 及 alt text 中標明「公開圖片／僅供參考」或「氛圍參考圖」。若要作正式廣告投放，應替換為發展商授權圖片或用戶提供的現場相片，並重新核實版權及圖片語境。
+- `la-mirabelle-exterior.jpg`：海瑅灣 I T1／T2 施工中公開現場相片；保留，標示「公開現場相片／施工中」。
+- `la-mirabelle-interior.jpg`：公開示範單位室內相片；保留，標示「公開示範單位圖片／僅供參考」。
+- `la-mirabelle-pool.jpg`：海景泳池宣傳／效果視覺；保留，標示「官方／公開宣傳視覺／非實景」。
+- `la-mirabelle-showflat.jpeg`：海瑅灣示範單位公開圖片；保留，標示用途及 28Hse 來源。
+- `mount-grand-reference.jpg`：明翹峯公開示範單位圖片／圖像；只用於明翹峯參考頁，不移植至海瑅灣 I。
+- `tko-waterfront-night.jpg`、`tko-daylight.jpg`、`lohas-park-aerial.jpg`、`city-edge.jpg`：只能作泛將軍澳／日出康城／城市邊緣的地段氛圍或公開參考，獨立於項目圖庫，不代表海瑅灣 I 實景。
+- `editorial-coastal.svg`：網站自製抽象海岸氛圍圖，標示「氛圍參考圖」。
+
+### 淘汰清單
+
+- `official-og.png`：官方路徑回傳 HTML，不是可用圖片。
+- 未能由來源 caption、項目頁或影像語境核實與海瑅灣 I／康城地段有關的泛用 stock／示意圖：不放入項目實景圖庫。
+- 任何只因色調相近而未完成來源及地點核對的圖片：不採用。
+
+### 對標研究摘要
+
+`benchmark-research.md` 綜合 The YOHO Hub、NOVO LAND、The Pavilia Farm、KOKO RESERVE 及 MIAMI CRESCENT。可採用的共通模式是「情緒 hero → 地段／產品證據 → 正式文件／聯絡」三層敘事；官方／賣方網站普遍把效果圖、實景、地圖、平面圖及正式文件分層，並以 sticky／浮動 CTA、有限度 reveal、lightbox 或 responsive hero 加強轉換。不可把未被來源證實的視差、hover 或跨項目影像當作事實，也不應以效果圖取代正式證據。
