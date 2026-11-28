@@ -2,10 +2,10 @@
 
 ## 專案與預覽
 
-- GitHub 工作副本：`/home/ubuntu/property-hero`；Vite 6 + 原生 JavaScript/CSS。`main`／`origin/main` 最新 commit：`721a6df69fb55a80ebcc1f693db3186c98804f8d`（`feat: link project imagery and enrich property details`），已正常推送且工作樹乾淨。
+- GitHub 工作副本：`/home/ubuntu/property-hero`；Vite 6 + 原生 JavaScript/CSS。功能 commit `721a6df69fb55a80ebcc1f693db3186c98804f8d`（`feat: link project imagery and enrich property details`）與後續交接文件更新均已推至 `main`／`origin/main`；最新文件 HEAD 請以 `git log -1` 查閱。
 - 分支 `main`；最後確認遠端基線 `451898d`。`origin` 為 `https://github.com/projackychan/property-hero.git`。
 - WebDev 專案目錄：`/home/ubuntu/propertyhero`。管理式 Preview（交接用，請先確認仍有效）：https://8328-i0cnzrqjtutgu0txesidx-c32c4f93.sg2.manus.computer 。正式網站未發布；需以 WebDev 專案設定確認 `publishing.auto_publish=false`。
-- WebDev checkpoint：`b74987b3cf5b2a5b5b145d2fb24830a5a4a5714f`，已推至 WebDev `origin/main`。保留 GitHub 版 `vite.config.js` 的五個明確項目路由 rewrite，勿以 WebDev 版覆蓋。兩份副本已分別正常提交／推送；不可 force-push。
+- WebDev checkpoint：`1941a4e7bfc69336c433d56299b3e6e798ddffc7`，已推至 WebDev `origin/main`。保留 GitHub 版 `vite.config.js` 的五個明確項目路由 rewrite，勿以 WebDev 版覆蓋。兩份副本已分別正常提交／推送；不可 force-push。
 
 ## 本輪改動
 

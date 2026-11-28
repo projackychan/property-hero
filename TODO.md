@@ -40,5 +40,5 @@
 - [x] 首頁項目圖片連結到各自詳情頁；alt、焦點及 WhatsApp CTA 分離。
 - [x] 詳情頁留白與視覺層次一併調整，不只縮短間距；使用索引圓章、建築圖紙底紋、不對稱對應樓盤照片及圖則區塊，並尊重 reduced-motion。
 - [x] Refresh Platform 概念轉譯研究加入 `research/design-references/`；保持 PH 品牌色、字體及查詢流程。
-- [x] 最終雙副本驗證完成；WebDev checkpoint `b74987b3` 及 GitHub `main` commit `721a6df` 已正常推送；`publishing.auto_publish=false`，未正式發布。
+- [x] 最終雙副本驗證完成；WebDev checkpoint `1941a4e7` 及 GitHub `main` commit `721a6df` 已正常推送；`publishing.auto_publish=false`，未正式發布。
 - [ ] 保留素材權利、三盤單頁樓書圖則及水印待辦（詳見上文及 HANDOFF.md），不可為完成本輪而抹除。
