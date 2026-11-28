@@ -2,10 +2,10 @@
 
 ## 專案與預覽
 
-- GitHub 工作副本：`/home/ubuntu/property-hero`；Vite 6 + 原生 JavaScript/CSS。
+- GitHub 工作副本：`/home/ubuntu/property-hero`；Vite 6 + 原生 JavaScript/CSS。`main`／`origin/main` 最新 commit：`721a6df69fb55a80ebcc1f693db3186c98804f8d`（`feat: link project imagery and enrich property details`），已正常推送且工作樹乾淨。
 - 分支 `main`；最後確認遠端基線 `451898d`。`origin` 為 `https://github.com/projackychan/property-hero.git`。
 - WebDev 專案目錄：`/home/ubuntu/propertyhero`。管理式 Preview（交接用，請先確認仍有效）：https://8328-i0cnzrqjtutgu0txesidx-c32c4f93.sg2.manus.computer 。正式網站未發布；需以 WebDev 專案設定確認 `publishing.auto_publish=false`。
-- WebDev checkpoint：`b74987b3cf5b2a5b5b145d2fb24830a5a4a5714f`，已推至 WebDev `origin/main`。保留 GitHub 版 `vite.config.js` 的五個明確項目路由 rewrite，勿以 WebDev 版覆蓋。兩份副本分別提交／推送；不可 force-push。
+- WebDev checkpoint：`b74987b3cf5b2a5b5b145d2fb24830a5a4a5714f`，已推至 WebDev `origin/main`。保留 GitHub 版 `vite.config.js` 的五個明確項目路由 rewrite，勿以 WebDev 版覆蓋。兩份副本已分別正常提交／推送；不可 force-push。
 
 ## 本輪改動
 
@@ -21,6 +21,6 @@
 
 - WebDev 與 GitHub 工作副本均已 `npm run build`；`node --check src/main.js`、`node --check vite.config.js`、`git diff --check` 通過。管理式 Preview 九個頁面路由均 HTTP 200，`/manus-routes.json` 亦 HTTP 200 且含九路由；首頁圖片連結使用各項目 slug。WebDev 截圖檢視七個桌面詳情頁及首頁、擎海、海瑅灣 I 三個 375px 手機首屏。
 - 保留尚未解決的圖片再用權確認、擎海／西沙／33 清水灣單頁圖則、部分水印原檔問題；不得擅自去水印或破壞原圖。
-- WebDev checkpoint 已保存；GitHub `main` 的功能與 handoff 更新正在此交接提交中。確認 `publishing.auto_publish=false`；網站未正式發布。
+- WebDev checkpoint 與 GitHub `main` 更新均已保存。已確認 `publishing.auto_publish=false`；網站未正式發布。管理式 Preview 可用來查看，交接 URL 使用前請再核實專案設定。
 
 研究補充：五個新盤交叉查核、索引編號、圖片缺口與照片提交表已納入 `research/five-new-launches/`；候選圖片原檔沒有重複複製進 GitHub，以免擴大 repo，網站實際使用素材仍在 `public/assets/`。新增樓盤操作流程位於 `skills/add-new-property-project/`。
