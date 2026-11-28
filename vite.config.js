@@ -4,7 +4,12 @@ import { resolve } from 'node:path';
 const routeEntries = {
   '/projects': 'projects/index.html',
   '/la-mirabelle': 'la-mirabelle/index.html',
-  '/mount-grand': 'mount-grand/index.html'
+  '/mount-grand': 'mount-grand/index.html',
+  '/the-atlas': 'projects/index.html',
+  '/sierra-sea': 'projects/index.html',
+  '/chester-ii': 'projects/index.html',
+  '/park-silicon': 'projects/index.html',
+  '/33-clear-water-bay': 'projects/index.html'
 };
 
 function routeHtmlPlugin() {

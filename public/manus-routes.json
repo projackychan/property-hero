@@ -1,1 +1,40 @@
-{"routes":[{"path":"/","title":"香港一手新盤一覽｜Property Hero"},{"path":"/projects","title":"香港一手新盤一覽｜Property Hero"},{"path":"/la-mirabelle","title":"海瑅灣 I｜La Mirabelle"},{"path":"/mount-grand","title":"明翹峯 MOUNT GRAND｜Property Hero"}]}
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "香港一手新盤一覽｜Property Hero"
+    },
+    {
+      "path": "/projects",
+      "title": "香港一手新盤一覽｜Property Hero"
+    },
+    {
+      "path": "/la-mirabelle",
+      "title": "海瑅灣 I｜La Mirabelle"
+    },
+    {
+      "path": "/mount-grand",
+      "title": "明翹峯 MOUNT GRAND｜Property Hero"
+    },
+    {
+      "path": "/the-atlas",
+      "title": "擎海 THE ATLAS｜Property Hero"
+    },
+    {
+      "path": "/sierra-sea",
+      "title": "西沙 SIERRA SEA｜Property Hero"
+    },
+    {
+      "path": "/chester-ii",
+      "title": "映匯 CHESTER II｜Property Hero"
+    },
+    {
+      "path": "/park-silicon",
+      "title": "PARK SILICON｜Property Hero"
+    },
+    {
+      "path": "/33-clear-water-bay",
+      "title": "33 清水灣｜Property Hero"
+    }
+  ]
+}
