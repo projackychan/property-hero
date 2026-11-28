@@ -1,6 +1,6 @@
 # Property Hero｜下一個 Manus 接手包
 
-> 這份文件是下一個 Manus 的第一閱讀入口。請先讀本文件，再讀 `README.md`、`AGENTS.md`、`TODO.md`、`plan.md`、`research-notes.md`、`benchmark-research.md`，最後才修改 `src/main.js` 或 `src/styles.css`。
+> 這份文件是下一個 Manus 的第一閱讀入口。請先讀本文件，再讀 `handoff/CTA-OPTIMIZATION-BRIEF.md`、`README.md`、`AGENTS.md`、`TODO.md`、`plan.md`、`research-notes.md`、`benchmark-research.md`，最後才修改 `src/main.js` 或 `src/styles.css`。
 
 ## 目前狀態
 
@@ -67,6 +67,12 @@ https://hkcms.centanet.com/FileUpload/20260121/2894f334-c834-44db-8ecc-c6026f4eb
 - 中原地產公開文章確認 `SIERRA SEA` 是西沙灣發展項目，並描述山、海、天及西沙社區語境：<https://hk.centanet.com/info/property-news/%E4%B8%80%E6%89%8B%E5%BF%AB%E8%A8%8A/SIERRA-SEA-%E6%96%B0%E6%9C%9F%E6%95%B8%E7%99%BB%E5%A0%B4-%E8%A5%BF%E6%B2%99%E7%81%A3%E6%B4%BB%E5%8A%9B%E7%A4%BE%E5%8D%80%E4%B8%A8%E5%B1%B1-%E6%B5%B7-%E5%A4%A9%E5%A3%AF%E9%BA%97%E6%99%AF%E8%87%B4-%E8%B6%85%E5%A4%A7%E5%9E%8B%E6%9C%83%E6%89%80/194509>。
 - 因此若下一個 Manus 套用圖片，建議使用本地檔 `handoff/preview-edits/centanet-sierra-reference.jpg`，並保留保守標籤：`中原地產公開圖片／地段氛圍參考圖`、`僅供參考，並非西沙 SIERRA SEA 實景或保證景觀`。provenance 來源應連至上面的中原地產文章或已核實的中原西沙項目頁，不要使用 hotlink。
 - 建議的 alt：`西沙及香港新界住宅群公開鳥瞰圖片，僅供參考，並非西沙 SIERRA SEA 實景`。
+
+## 新增：CTA 轉化優化規格
+
+2026-11-28 的 `/grill-me` 訪問已確認下一輪工作以 WhatsApp 轉化為首要目標。完整規格已保存於 `handoff/CTA-OPTIMIZATION-BRIEF.md`，包括最終主 CTA「查詢及預約參觀」、首頁選樓盤後再開 WhatsApp、項目詳情頁直接帶入項目、未決定樓盤的一般查詢分流、24 小時專人跟進／通常 30 分鐘內回覆的服務承諾、自然訊息格式、現況程式缺口及驗收要求。
+
+這份規格是產品決策，不是已完成的程式修改；目前網站仍有舊版 CTA、直接 WhatsApp 入口及部分姓名／電話表單，下一個 Manus 必須先盤點後再統一，不要誤以為方案已經落地。
 
 ## 下一步實作建議
 
