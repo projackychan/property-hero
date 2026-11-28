@@ -1,8 +1,8 @@
 # Property Hero
 
-香港一手新盤導流網站，使用 Vite、原生 JavaScript 及 CSS 建立。主頁 `/` 與 `/projects` 是全港新盤索引，按地區瀏覽項目；目前包含海瑅灣 I La Mirabelle 及北角明翹峯 MOUNT GRAND。
+香港一手新盤索引及查詢導流網站，以 Vite 6、原生 JavaScript/CSS 建立。保留 PH 品牌色、繁體中文內容及電話／WhatsApp 轉換流程。
 
-## 開發
+## 開發與檢查
 
 ```bash
 npm install
@@ -10,15 +10,15 @@ npm run dev
 npm run build
 ```
 
-開發服務使用 port 3000。主要路由如下：
+主要路由（九條）：
+- `/`、`/projects`：樓盤索引
+- `/la-mirabelle`：海瑅灣 I
+- `/mount-grand`：明翹峯
+- `/the-atlas`：擎海
+- `/sierra-sea`：西沙 SIERRA SEA
+- `/chester-ii`：映匯 CHESTER II
+- `/park-silicon`：PARK SILICON
+- `/33-clear-water-bay`：33 清水灣
+- `/manus-routes.json`：路由 manifest
 
-- `/`、`/projects`：全港新盤索引
-- `/la-mirabelle`：海瑅灣 I，物業編號 `P000001226`
-- `/mount-grand`：明翹峯 MOUNT GRAND，物業編號 `E000019788`
-- `/manus-routes.json`：公開路由 manifest
-
-## 重要規則
-
-所有 WhatsApp／電話 CTA 使用 `+852 5324 1737`。新增樓盤必須先核實廣告物業編號，並以至少兩個公開物業／代理來源交叉核對；不要把中介平台的 Ref no. 當成物業編號。圖片若屬公開參考素材，頁面必須標註「公開圖片／僅供參考」。
-
-詳細交接資料見 [`HANDOFF.md`](./HANDOFF.md)，可重用新增樓盤流程見 [`skills/add-new-property-project/SKILL.md`](./skills/add-new-property-project/SKILL.md)。
+詳見 [HANDOFF.md](./HANDOFF.md)；Refresh 設計轉譯保存在 `research/design-references/`，新盤資料及素材核查保存在 `research/five-new-launches/`。公開網站不顯示逐圖來源與用途標籤；來源／權利備註留在內部研究文件。官方影像來源不等同開放授權，正式公開前須完成既有權利核查。

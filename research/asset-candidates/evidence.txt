@@ -1,0 +1,28 @@
+明翹峯 MOUNT GRAND — image candidate source evidence (internal)
+
+Project identity and scope
+- Project: 明翹峯 MOUNT GRAND, North Point, at 66 Fort Street / 57 Kin Wah Street; one residential tower, 46 flats. No separate phase is indicated in official and independent sources; do not use this unified ID to imply multiple phases.
+- Official developer project site: https://www.mountgrand.com.hk/zh-hk/
+- Independent Centaline project page: https://hk.centanet.com/info/new-property/NORTH-POINT/MOUNT-GRAND/2534
+
+A — building.jpg
+- Image search result position 8; result title: 明翹峯｜北角一手新盤價錢、價單及成交| 28Hse 香港屋網
+- Image-search direct asset URL: https://files.manuscdn.com/search-media/310519663528759374/aF1BbnPu5rfR0zUz6ntb3U/LQrKck9mjfhYH34jWFrGr5.jpg
+- Image-search supplied file copied from: /home/ubuntu/upload/search_images/oCIWVuyxBbNc.jpg
+- Source page: https://www.28hse.com/new-properties/%E6%98%8E%E7%BF%B9%E5%B3%AF
+- Cross-checks: https://www.mountgrand.com.hk/zh-hk/ ; https://hk.centanet.com/info/new-property/NORTH-POINT/MOUNT-GRAND/2534
+- 28Hse's project page names Mount Grand/明翹峯, gives both street addresses, and its gallery identifies project exterior at Kin Wah Street plus nearby views which mark the project in green. Selected image is an on-site camera photo of the construction/building area (green netting), not a rendering. Single-tower project; no phase applies.
+
+B — showflat.jpg
+- Image search result position 7; result title: 明翹峯示範單位| 383呎無改動兩房「眼鏡房」布局方正實用（多圖有片）| 北角新盤| am730
+- Image-search direct asset URL: https://files.manuscdn.com/search-media/310519663528759374/aF1BbnPu5rfR0zUz6ntb3U/goYBoMmxR8RYqmrfJzLuAi.JPG
+- Image-search supplied file copied from: /home/ubuntu/upload/search_images/9vY2MCnbvJZi.jpg
+- Source page read: https://www.am730.com.hk/article/1064531
+- Cross-checks: https://hk.centanet.com/info/property-news/%E5%9C%B0%E7%94%A2%E6%96%B0%E8%81%9E/%E6%98%8E%E7%BF%B9%E5%B3%AF3-5%E7%B1%B3%E9%AB%98%E6%A8%93%E5%BA%95%E7%A4%BA%E7%AF%84%E5%96%AE%E4%BD%8D%E6%9B%9D%E5%85%89-383%E5%91%8E%E5%85%A9%E6%88%BF%E5%AE%A2%E5%BB%B3%E9%95%B74-5%E7%B1%B3/195388 ; https://ps.hket.com/article/4231391 ; https://www.ricacorp.com/articles/2026/11/19/%E6%98%8E%E7%BF%B9%E5%B3%AF%E7%A4%BA%E7%AF%84%E5%96%AE%E4%BD%8D-383%E5%91%8E%E7%84%A1%E6%94%B9%E5%8B%95%E5%85%A9%E6%88%BF%E3%80%8C%E7%9C%BC%E9%8F%A1%E6%88%BF%E3%80%8D/
+- am730 article explicitly names the development and its address (66 Fort Street / 57 Kin Wah Street), says the physical show flat was built to 18/F Flat B, 383 sq ft, two-bedroom, and includes a gallery captioned “20261118lawkh 明翹峯示範單位”. The selected photo has the am730 watermark and depicts a furnished, built kitchen/living room (not a CGI render). Centaline and Ricacorp independently confirm the sample-flat type and size; HKET identifies the same project and show-flat. Sample flat at Railway House, Tsim Sha Tsui, is a physical demonstration unit based on Mount Grand 18/F Flat B, not a different residential development. Single tower; no phase applies. Official developer page explicitly warns its computer-altered aerials/renderings are simulated; those were excluded.
+
+C — floorplan.pdf
+- Official sales brochure and source/direct PDF URL: https://www.mountgrand.com.hk/gm_cms/uploads/MountGrandSBFINAL20261112.pdf
+- Official sales information page: https://www.mountgrand.com.hk/zh-hk/salesinfo
+- Cross-checks: https://hk.centanet.com/info/new-property/NORTH-POINT/MOUNT-GRAND/2534 ; https://www.century21-goodwin.com/en/firsthand/661 ; https://www.28hse.com/new-properties/%E6%98%8E%E7%BF%B9%E5%B3%AF
+- Saved PDF is only PDF page 22 (printed brochure page 20), extracted from the official 60-page brochure. It is headed “Floor Plans of Residential Properties in the Development” and expressly captioned “2/F-3/F, 5/F-12/F, 15/F-23/F and 25/F-28/F Floor Plan.” It shows the standard floor with both A and B flats. The Centaline page independently lists the same standard-floor ranges. This is not the site layout page (printed page 18). The 28/F units have associated roof areas; no other phase applies.
