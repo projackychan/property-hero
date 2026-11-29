@@ -24,3 +24,9 @@
 - WebDev checkpoint 與 GitHub `main` 更新均已保存。已確認 `publishing.auto_publish=false`；網站未正式發布。管理式 Preview 可用來查看，交接 URL 使用前請再核實專案設定。
 
 研究補充：五個新盤交叉查核、索引編號、圖片缺口與照片提交表已納入 `research/five-new-launches/`；候選圖片原檔沒有重複複製進 GitHub，以免擴大 repo，網站實際使用素材仍在 `public/assets/`。新增樓盤操作流程位於 `skills/add-new-property-project/`。
+
+## 第七輪交接補記（2026-11-29）
+- GitHub 副本已同步七份逐盤核實研究檔（`research/property-detail-content/01-*.md` 至 `07-*.md`）、更新後的 TODO 與本輪交接資訊，以及已核實地址、會所／設施、圖則、索引移除和圖片素材修改。
+- 詳情頁優先突出項目位置；不在客戶介面展示美聯內部索引。明翹峯索引卡採用售樓展示場樓宇模型照，不是室內示範單位相片。擎海為第2期頁面，保留第2期官方圖則文件，不混用第1期圖則。
+- 多期設施的開放、住戶使用及分期安排未核實時，以限制說明呈現；規劃效果圖、施工照及整體項目參考照沒有稱作落成實景。
+- 本輪需獨立驗證 GitHub 工作副本的 build、JS 語法及 diff；保留 GitHub 專屬 `vite.config.js` 詳情路由 rewrite。GitHub `main` 是程式碼同步副本；正式網站未發布。
