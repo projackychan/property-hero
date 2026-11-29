@@ -29,4 +29,9 @@
 - GitHub 副本已同步七份逐盤核實研究檔（`research/property-detail-content/01-*.md` 至 `07-*.md`）、更新後的 TODO 與本輪交接資訊，以及已核實地址、會所／設施、圖則、索引移除和圖片素材修改。
 - 詳情頁優先突出項目位置；不在客戶介面展示美聯內部索引。明翹峯索引卡採用售樓展示場樓宇模型照，不是室內示範單位相片。擎海為第2期頁面，保留第2期官方圖則文件，不混用第1期圖則。
 - 多期設施的開放、住戶使用及分期安排未核實時，以限制說明呈現；規劃效果圖、施工照及整體項目參考照沒有稱作落成實景。
-- 本輪需獨立驗證 GitHub 工作副本的 build、JS 語法及 diff；保留 GitHub 專屬 `vite.config.js` 詳情路由 rewrite。GitHub `main` 是程式碼同步副本；正式網站未發布。
+- GitHub 工作副本已通過 build、JS 語法與 diff 檢查並推送至 `main`；專屬 `vite.config.js` 詳情路由 rewrite 保持原樣。GitHub `main` 是程式碼同步副本，正式網站未發布。
+
+## 最終保存狀態（2026-11-29）
+- GitHub 本輪程式與素材同步 commit `f1d8a9f7ece0566ffaf6b508eb1a489852d1b565` 已推送至 GitHub `main`；七份逐盤研究檔及兩份綜合研究紀錄均已同步。
+- WebDev `main` 已保存 checkpoint `fde8b464b727405ec974c8f26418bda0375c2cc2`；其靜態建置宣告為 `npm ci && npm run build`，輸出 `dist`。
+- WebDev `publishing.auto_publish=false`，網站未正式發布。九個路由、路由 manifest 與五項新增素材於預覽均 HTTP 200；公開 bundle 未發現 Midland P／E 內部索引碼。
