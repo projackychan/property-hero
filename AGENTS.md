@@ -1,7 +1,7 @@
 # AI Agent Instructions
 
-先讀 `HANDOFF.md`、`README.md`、`research/design-references/refreshplatform-peekpaper.md` 和相關素材研究文件。保留 Vite 6 + 原生 JavaScript/CSS；不要覆蓋 `vite.config.js` 的明確項目路由 rewrite。
+先讀 `HANDOFF.md`、`README.md`、`skills/add-new-property-project/SKILL.md` 及 `research-notes.md`。保留 Vite + 原生 JavaScript/CSS 架構，除非使用者明確要求重構。
 
-使用繁體中文及香港物業語境；CTA 使用 +852 5324 1737。不得虛構物業資料或把圖像稱作已落成實景。網站介面不顯示逐圖來源／用途標籤；來源與權利狀態留在內部研究，且官方來源不代表獲得再用授權。不要裁除權利水印或覆寫原圖，除非有無水印授權檔／權利人許可。
+網站文案使用繁體中文／廣東話語氣。所有 CTA 使用 +852 5324 1737。新增樓盤必須核實廣告物業編號，至少以兩個公開來源交叉核對；不要把中介 Ref no. 當物業編號。所有公開圖片要標註「公開圖片／僅供參考」。
 
-每次修改執行 `npm run build`、`node --check src/main.js`、`node --check vite.config.js`、`git diff --check`，並核對路由及 `public/manus-routes.json`。保留圖片 alt、鍵盤焦點、reduced-motion、CTA 與歷史待辦。不得 force-push；正式發布需另行明確授權。
+每次修改後至少執行 `npm run build`、`git diff --check`，並檢查頁面路由及 `public/manus-routes.json`。提交前不要刪除研究來源、不要虛構樓盤資料、不要把未知路徑靜默指向另一個樓盤。

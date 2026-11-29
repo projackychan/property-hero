@@ -1,22 +1,72 @@
+# Property Hero｜多期新盤索引與展廳視覺改版
+
+## Design Read 與 Before-and-After 決策紀錄
+
+- **Artifact / audience：** 香港一手新盤索引頁，面向正在比較新盤及預約睇樓的香港買家。
+- **Visual language / mode：** 香港海岸編輯式售樓展廳；**Redesign · Preserve**。以 OneHSE 首頁的「大圖索引、項目詳情與查詢動作分開」作概念參考，不複製其商標、色彩或文案。
+- **Five dials：** 視覺變化 6（不等高卡片與大圖位，但保留品牌骨架）；動態 6（有節奏的入場揭示，非長視差）；資訊密度 4（每卡只列最重要且口徑安全的資料）；素材依賴 8（樓盤頁依賴真實相關相片，缺圖明示待補，不用 CSS 假造場景）；品牌忠實度 9（保留 Property Hero 海藍、深海墨綠、米白、砂岩金及既有文字與轉換流程）。
+- **Positioning：** 敘事角色是新盤導覽；主要觀看距離為手機及桌面螢幕；情緒是精緻、沉著而有展廳張力；首屏留給品牌、核心標題與清楚的瀏覽／查詢行動，其後再展開項目卡。
+- **Design system：** 保留 Noto Serif TC 大標與 Noto Sans TC 介面字；現有 CSS tokens 為唯一色彩來源；卡片不等高、圖片先行、直排編號及砂金定位角線形成品牌節奏；不新增 UI 框架或遠端圖像依賴。互動 easing 使用快速 ease-out、自訂曲線，hover 只限細幅圖片推近及箭頭位移；入場動畫以 opacity／transform 為主，首次揭示可以輕量 clip-path，短距離、短時間，尊重 reduced-motion。
+- **Brand essence / voice：** 為香港新盤買家整理可比較的項目資訊和參觀入口；沉著、精緻、可信。標題直接、不誇張，例如「香港新盤，由一眼看清開始。」和「先看項目，再決定下一步。」
+- **Logo：** 原創 PH 建築線條與海平線標記，輸出獨立 SVG 檔並以 `<img>` 引用，供網站品牌標記及 favicon 使用；不可只用文字或 CSS 圖形代替。
+- **Before-and-after：** Preserve 現有身份、繁體中文內容、既有 SEO、資料免責聲明、路由與轉換流程；改善索引首屏比例、卡片圖片位置、卡片節奏與品牌 icon；移除逐張圖片來源／用途 UI 及誤導素材；保留研究來源於內部檔案。最高風險為圖片再用權不明；回退方式是保留項目資料、改用清楚標示的品牌佔位，等待業主提供已授權相片。
+
+## 目標、資料規則與交付邊界
+
+五個屋苑各只建立一張卡；多期合併為同一項目，物業編號只用目前可核實的最新美聯新盤 P 索引，不以一般 E 屋苑碼替代，也不按序號規律推測。卡片數據只顯示口徑能代表全盤的已核實資料；單一期數或相鄰獨立項目資料不得冒充全盤統計。五盤 P 編號依次為：擎海 `P000001305`（第2期）、西沙 SIERRA SEA `P000001279`（第2C(2)期）、映匯 CHESTER II `P000001292`、PARK SILICON `P000001272`（第2期 PALO SPRINGS）、33 清水灣 `P000001299`（目前核實第1期）。更完整的交叉查核與尚未核實的後續期數見 `research/five-new-launches/`。
+
+素材要與新盤或附近地點相關，並具網站展示權；目前擎海、西沙及映匯的本地圖精確原檔／再用權未核實，PARK SILICON 和 33 清水灣沒有可嵌入的已核准圖片。這五盤先使用誠實的項目專屬待補佔位，等使用者補交相片。明翹峯的既有官方附近航拍再用權也未核實；逐項清單在 `research/five-new-launches/image-assets-needed.md`。裁切不覆寫原檔；權利標示水印不擅自抹除，需替代授權版本或權利人許可。網站畫面不展示每張圖的來源與用途；內部紀錄保留完整來源，替代文字和全站一般免責聲明保留。
+
+維持 Vite 6、原生 JavaScript／CSS，不新增依賴；只在管理式 Preview 檢視，`publishing.auto_publish` 維持 `false`，絕不正式發布。GitHub 更新待完整實作及 Preview 回饋後：比較 `/home/ubuntu/propertyhero` 與獨立 GitHub 工作副本 `/home/ubuntu/property-hero`，檢查遠端最新 `main`，保留兩邊既有工作，不 force-push。
+
+## 受保護的產品合約
+
+保留路由 `/`、`/projects`、`/la-mirabelle`、`/mount-grand` 及 `public/manus-routes.json`；保留電話／WhatsApp CTA、訊息格式、選盤器、地區篩選、燈箱、原生鍵盤互動、焦點還原、SEO metadata、canonical、JSON-LD、社交預覽與既有一般免責聲明。這一輪不新增五個詳細頁，不聲稱正式發布。
+
+## 專案結構與實作責任
+
+- `src/main.js`：SPA 路由、七個項目資料、索引頁與兩個項目詳細頁、CTA 和互動。更新五盤編號／安全摘要；每個屋苑一張卡；首頁卡片只使用已核權素材或待補佔位；移除 UI 上每圖來源及用途文字；不變更既有路由與轉換合約。
+- `src/styles.css`：既有全站 token、首頁展廳式首屏、不等高圖片卡、響應式排版、focused/reduced-motion 狀態與輕量動態。
+- `public/assets/property-hero-brand/`：原創 PH／海平線品牌圖示 SVG；`public/favicon.svg` 使用同一圖形；所有頁面由 `<img>` 引用獨立標記。
+- `brand-spec.md`：記錄品牌圖檔、色彩、字體、圖像策略及待補素材狀態。
+- `public/assets/references/`：保留既有使用者原圖與裁切副本；未確認權利的五盤素材不接入新卡。
+- `public/manus-routes.json`：現有路由不變，維持完整清單。
+- `research/five-new-launches/`、`research-notes.md`、`TODO.md`、`HANDOFF.md`：保存逐盤來源、圖像權利需求、當前進度及雙工作副本交接情況。
+
+## 實作順序
+
+先做可預覽 v0：更新索引卡資料／五個 P 編號、獨特 PH 圖標、圖片先行的不對稱卡片結構，以及明確的素材待補佔位；讓使用者先在 Preview 修正方向。收到方向回饋及圖片後再完成完整視覺、各頁圖片標籤／來源 UI 移除與動態細節；保留鍵盤、觸控及 reduced-motion 可用性。
 
 
-## 第二輪實施補充：evidence-led motion
+## 第六輪：Refresh Platform 參考延伸（方向已獲使用者確認）
 
-第二輪沿用「編輯式海岸住宅」方向，並把對標研究落實為三層路徑：官方／公開宣傳 hero 建立氣氛；sticky facts、地段敘事及圖片 provenance 提供可核對證據；FAQ、來源區、表單及 WhatsApp 完成轉換。這是 Extension／Preserve 模式，不重寫原有 SPA 路由及資料流。
+- **設計閱讀：** 面向準備比較香港新盤並尋找睇樓入口的買家；屬 Redesign · Preserve。視覺語言採「香港物業編輯式導覽 × 克制動態」：Refresh 的單一主張、醒目主 CTA、次要探索 CTA 及一個貫穿版面的鮮明視覺筆觸，轉譯成 Property Hero 的海岸定位線，使用真實樓盤照片而非抽象建築插畫。
+- **五個調校值：** 視覺變化 6（在保留色彩與字體下加強構圖節奏）；動態 6（首頁與詳情頁有節制的揭示、地標線延展及圖片回饋）；資訊密度 6（保留資料，縮短 hero／區塊間距）；素材依賴 8（使用已接入且與樓盤關聯的照片）；品牌忠實度 9（保留 PH 標記、配色、中文文案語氣和查詢旅程）。
+- **定位四問：** 首屏負責指向「看項目／查詢」，不是裝飾封面；手機與桌面並重，內容以手機可快速掃讀為先；色溫沉穩但有展廳動勢；詳情頁一屏內可看見項目名、重要資料與預約 CTA，並縮短各圖庫／圖則區段之間的空檔。
+- **設計系統提案：** 保留 `#19353a`、`#4e7d80`、`#c7ad8e`、`#f5f1e9` 以及 Noto Serif TC／Noto Sans TC；沿用 8px 間距節奏、利落方角、既有輕陰影，不新增字體或套件。物業詳情區段桌面上下距約 64–88px、手機約 44–60px；圖片構圖要緊密但保留可讀圖說。主 CTA「查詢及預約參觀」優先，次 CTA 導向圖庫／圖則。
+- **動態提案：** 詳情 hero 的海岸定位線一次性繪出（約 1.2–1.6 秒），文字使用短距離淡入；滾動區塊用約 350–600ms 的 opacity／translate reveal，樓盤圖只在滑鼠可 hover 裝置輕推近。互動 CTA 只做即時短 press feedback；`prefers-reduced-motion` 關閉位移／描線，不移除內容或焦點狀態。
+- **Before/after：** Preserve 路由、SEO、可見樓盤資料、各項目圖像及替代文字、查詢表／WhatsApp 訊息和按鈕、焦點導覽、站點免責文案。Improve 圖片卡可鍵盤操作並導航、詳情頁留白與 CTA 層級，並以樓盤索引章、建築圖紙網格、非對稱樓盤／示範單位相片編排與圖則紙感區塊增加與物業主題相關的視覺豐富度；不是單純縮小 section padding。Remove 空白過高但不刪資料，不增加未核實宣傳主張。最高風險是壓縮留白時造成內容擁擠；回退方式為保留所有內容並只縮短 section padding。
+- **使用者確認：** 2026-11-29 同意沿用配色／字體、海岸定位線及上述動態強度。先交可預覽 v0，再完成細節；不正式發布。
 
-### 新增設計決定
 
-- Hero 使用官方已核實的 LA MIRABELLE I 宣傳素材，桌面與手機採獨立圖片構圖；所有 hero 文案及標籤明確寫「官方網站宣傳視覺／畫家想像／非實景」。
-- 以 `provenanceMarkup()` 作共用來源揭示元件，顯示影像用途、來源連結及短版 disclaimer；第三方地段參考仍獨立於項目圖庫。
-- 以 sticky project fact rail、scroll progress、section reveal、低幅 hero parallax、圖片 hover／focus reveal、lightbox transition 及表單狀態回饋建立動效層級；不加入沒有證據支持的重型視差、WebGL 或不可跳過 preloader。
-- Lightbox 支援 Escape、左右方向鍵、圖片切換、focus restoration；`prefers-reduced-motion` 下回退為靜態內容。
-- 手機優先使用 lazy loading、明確圖片尺寸、獨立 hero asset、底部 CTA safe area 及無 hover 依賴的 provenance 展開。
+### 第六輪實作紀錄
 
-### 第二輪實作檔案
+- 主頁項目圖片為語意化詳情連結，保留描述性 alt 並與 WhatsApp CTA 分離。
+- 詳情頁以海岸定位線、樓盤序號圓章、建築圖紙底紋、不對稱現場／示範單位影像、圖則底紋及分段揭示增加展廳層次；延續品牌色字、CTA、鍵盤焦點與 reduced-motion。只使用已在專案資料中對應的圖片／欄位，不新增未核實物業聲稱。
 
-- `src/main.js`：官方 hero、圖片用途及來源 metadata、fact rail、provenance drawer、lightbox navigation、scroll motion、表單 feedback。
-- `src/styles.css`：hero media layer、progress、sticky rail、provenance detail、transition、focus、mobile 及 reduced-motion。
-- `public/assets/official/`：官方 hero desktop、horizontal、vertical 素材。
-- `research-notes.md`：官方聲明、28Hse／HKT 交叉核對、素材用途及淘汰清單。
-- `benchmark-research.md`：五個香港新盤展示網站的交叉對標 synthesis。
-- `TODO.md`：第二輪交付及驗收條件。
+## 第八輪：七個項目頁圖片與官方文件資訊（2026-11-29）
+- **模式：** Redesign · Preserve。補強七個既有項目詳情頁的圖片／文件資訊，不另起品牌、不改路由與查詢流程。
+- **保留：** Property Hero 海藍、深海墨綠、暖米白、砂岩金與 Noto Serif TC／Noto Sans TC；各項目已核實資料、地址免責、圖像性質說明、地圖入口、設施限制、SEO、鍵盤操作與 WhatsApp／電話 CTA。
+- **改善：** 整理項目／現場、示範單位、設施影像與戶型圖的視覺層次；以較大的本地圖片、清楚圖說及原尺寸檢視，避免零散插圖；七盤均加入發展商官方售樓說明書或官方銷售資料頁入口，期數標示依內部核實資料。
+- **移除：** 不用其他項目的圖片填空，不以模糊或錯期圖則冒充指定戶型，不把模型／效果圖／施工照稱作完工實景；不新增未核實銷售或會所聲稱。
+- **設計系統：** 沿用 `#19353a`、`#4e7d80`、`#c7ad8e`、`#f5f1e9` 和既有字體；使用網站現有間距、紙感圖則區塊與海岸展廳圖片編排，不新增依賴。桌面採不對稱照片佈局，手機改為易讀單欄；互動尊重 reduced-motion。
+- **高風險與回退：** 高解像圖的重用權、載入重量與跨期圖則錯置。只使用與樓盤對應的項目素材並保留內部來源／授權註記；必要時退回既有素材或官方 PDF 入口。`publishing.auto_publish` 保持 false，不正式發布。
+- **實作責任：** `src/main.js` 維護七盤圖片、官方樓書／銷售頁 URL、圖說與 renderer；海瑅灣 I 及明翹峯各自 renderer 要有一致的文件區塊。`src/styles.css` 提供共用圖庫、文件入口、響應式高清圖片／圖則樣式。新增素材置於 `public/assets/projects/`；來源與權利狀態只留內部研究／交接文件；`public/manus-routes.json` 路由集合不變。
+- **使用者確認：** 2026-11-29 確認套用全部七個項目頁，沿用品牌色與字體，保留既有功能和查詢流程。
+
+## 第九輪：七盤平面圖圖片化、示範單位圖及買家 FAQ（2026-11-29）
+- **目標：** 對七個樓盤詳情頁逐頁呈現與正確期數相符的平面圖圖片，不可只留售樓說明書文字連結；每頁展示相關示範單位圖片；全部項目頁新增深入、貼近客戶實際決策問題的「Clear answers first」常見問答。
+- **圖則策略：** 使用發展商售樓書內相符期數／座數／樓層的原始圖頁。對單頁圖則以 PDF 原頁渲染成圖片，保留原始比例、完整內容、期數與圖說；不可 AI 重繪、推測、混期或壓掉圖中註記。保留官方售樓書作延伸閱讀，但不得用它取代頁面上的圖像平面圖。
+- **示範單位圖片：** 先找發展商官方原始照片及對應戶型／期數，不用其他樓盤或錯期照片。每張圖附描述性 alt、對應期數／房號（只有來源支持時）及實景／效果圖性質標籤。只將使用者提供的有權使用原圖、或來源提供的無水印圖納入；不得去除第三方水印，若使用權已確認但只有帶水印副本，請改找乾淨原圖或請使用者提供乾淨版本。
+- **FAQ 方向：** 每盤至少 4 個問題，以客戶比較及落實睇樓會問的價格／付款、戶型實用性、位置交通、交樓／設施／持有成本等為素材；按每個樓盤自身資料選題。每個答案要簡明直接、能說明資料現況及需再向發展商核實之處；涉及變動資料不寫死。研究來源只留內部紀錄，不塞進客戶 UI。
+- **保留：** 維持 Property Hero 品牌、七條既有項目路由、所有 WhatsApp／電話 CTA、位置／設施說明、SEO、表單、焦點與鍵盤互動及 `prefers-reduced-motion`；售樓書按鈕作補充保留，`publishing.auto_publish=false`，不正式發布。
