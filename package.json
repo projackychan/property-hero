@@ -5,8 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3000",
+    "prebuild": "node scripts/project-check.mjs preview",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0 --port 3000"
+    "check": "node scripts/project-check.mjs preview",
+    "check:build": "node scripts/project-check.mjs build-output",
+    "assets:register": "node scripts/generate-asset-rights-register.mjs",
+    "release": "node scripts/project-check.mjs release && PROPERTY_HERO_BUILD_MODE=release vite build",
+    "preview": "vite preview --outDir dist-preview --host 0.0.0.0 --port 3000"
   },
   "devDependencies": {
     "vite": "6.1.0"
