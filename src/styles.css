@@ -950,3 +950,16 @@ body:has(.property-detail-main) .site-header{color:var(--ink);background:rgba(va
   .detail-gallery-category{grid-template-rows:auto minmax(250px,1fr)}
   .detail-gallery-card .detail-image-open img{height:clamp(210px,65vw,340px)}
 }
+
+
+/* WhatsApp CTA consistency: visible brand mark + explicit channel label. */
+.whatsapp-cta{display:inline-flex;align-items:center;gap:8px}
+.whatsapp-icon{display:block;width:18px;height:18px;flex:0 0 18px;color:#25D366}
+.button.whatsapp-cta{justify-content:center}
+.whatsapp-float:before{display:none}
+.whatsapp-float .whatsapp-icon{width:20px;height:20px;flex-basis:20px}
+.mobile-cta-main{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+@media(max-width:800px){
+  .mobile-cta{flex-direction:column;gap:3px;min-height:68px}
+  .mobile-cta small{font-size:10px;line-height:1.2}
+}

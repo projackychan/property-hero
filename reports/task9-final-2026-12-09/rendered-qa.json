@@ -1,0 +1,115 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "香港一手新盤一覽｜Property Hero",
+      "lang": "zh-Hant",
+      "image_elements": 10,
+      "loaded_images": 10,
+      "whatsapp_links": 11,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/home-desktop-full.png"
+    },
+    {
+      "route": "/projects",
+      "status": 200,
+      "title": "香港一手新盤項目索引｜Property Hero",
+      "lang": "zh-Hant",
+      "image_elements": 10,
+      "loaded_images": 10,
+      "whatsapp_links": 11,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/projects-desktop-full.png"
+    },
+    {
+      "route": "/la-mirabelle",
+      "status": 200,
+      "title": "海瑅灣 I LA MIRABELLE｜康城站上蓋新盤資料",
+      "lang": "zh-Hant",
+      "image_elements": 12,
+      "loaded_images": 11,
+      "whatsapp_links": 9,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/la-mirabelle-desktop-full.png"
+    },
+    {
+      "route": "/mount-grand",
+      "status": 200,
+      "title": "明翹峯 MOUNT GRAND｜北角一手新盤資料",
+      "lang": "zh-Hant",
+      "image_elements": 8,
+      "loaded_images": 7,
+      "whatsapp_links": 8,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/mount-grand-desktop-full.png"
+    },
+    {
+      "route": "/the-atlas",
+      "status": 200,
+      "title": "擎海 THE ATLAS｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "image_elements": 8,
+      "loaded_images": 7,
+      "whatsapp_links": 8,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/the-atlas-desktop-full.png"
+    },
+    {
+      "route": "/sierra-sea",
+      "status": 200,
+      "title": "西沙 SIERRA SEA｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "image_elements": 9,
+      "loaded_images": 8,
+      "whatsapp_links": 8,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/sierra-sea-desktop-full.png"
+    },
+    {
+      "route": "/chester-ii",
+      "status": 200,
+      "title": "映匯 CHESTER II｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "image_elements": 8,
+      "loaded_images": 7,
+      "whatsapp_links": 8,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/chester-ii-desktop-full.png"
+    },
+    {
+      "route": "/park-silicon",
+      "status": 200,
+      "title": "PARK SILICON｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "image_elements": 8,
+      "loaded_images": 7,
+      "whatsapp_links": 8,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/park-silicon-desktop-full.png"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "status": 200,
+      "title": "33 清水灣｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "image_elements": 7,
+      "loaded_images": 6,
+      "whatsapp_links": 8,
+      "horizontal_overflow": false,
+      "screenshot": "/home/ubuntu/work/property-hero-task2/checkpoints/task9-final-2026-12-09/screenshots/33-clear-water-bay-desktop-full.png"
+    }
+  ],
+  "price_word_matches": [],
+  "price_amount_matches": [],
+  "whatsapp_issues": [],
+  "image_issues": [],
+  "console_errors": [],
+  "page_errors": [],
+  "request_failures": []
+}

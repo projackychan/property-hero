@@ -1,0 +1,1360 @@
+{
+  "origin": "http://localhost:3100",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "香港一手新盤一覽｜Property Hero",
+      "lang": "zh-Hant",
+      "anchor_count": 34,
+      "image_count": 10,
+      "table_count": 0
+    },
+    {
+      "route": "/projects",
+      "status": 200,
+      "title": "香港一手新盤項目索引｜Property Hero",
+      "lang": "zh-Hant",
+      "anchor_count": 34,
+      "image_count": 10,
+      "table_count": 0
+    },
+    {
+      "route": "/la-mirabelle",
+      "status": 200,
+      "title": "海瑅灣 I LA MIRABELLE｜康城站上蓋新盤資料",
+      "lang": "zh-Hant",
+      "anchor_count": 39,
+      "image_count": 12,
+      "table_count": 0
+    },
+    {
+      "route": "/mount-grand",
+      "status": 200,
+      "title": "明翹峯 MOUNT GRAND｜北角一手新盤資料",
+      "lang": "zh-Hant",
+      "anchor_count": 33,
+      "image_count": 8,
+      "table_count": 0
+    },
+    {
+      "route": "/the-atlas",
+      "status": 200,
+      "title": "擎海 THE ATLAS｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "anchor_count": 33,
+      "image_count": 8,
+      "table_count": 0
+    },
+    {
+      "route": "/sierra-sea",
+      "status": 200,
+      "title": "西沙 SIERRA SEA｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "anchor_count": 34,
+      "image_count": 9,
+      "table_count": 0
+    },
+    {
+      "route": "/chester-ii",
+      "status": 200,
+      "title": "映匯 CHESTER II｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "anchor_count": 34,
+      "image_count": 8,
+      "table_count": 0
+    },
+    {
+      "route": "/park-silicon",
+      "status": 200,
+      "title": "PARK SILICON｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "anchor_count": 33,
+      "image_count": 8,
+      "table_count": 0
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "status": 200,
+      "title": "33 清水灣｜香港一手新盤資料",
+      "lang": "zh-Hant",
+      "anchor_count": 32,
+      "image_count": 7,
+      "table_count": 0
+    }
+  ],
+  "links": [
+    {
+      "route": "/",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCH DIRECTORY"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/la-mirabelle",
+      "text": "01"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/la-mirabelle",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/mount-grand",
+      "text": "02"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/mount-grand",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/the-atlas",
+      "text": "03"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/the-atlas",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "04"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "05"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "06"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/33-clear-water-bay",
+      "text": "07"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/33-clear-water-bay",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢項目\n↗"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCH DIRECTORY"
+    },
+    {
+      "route": "/",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢合適項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCH DIRECTORY"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢合適項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/la-mirabelle",
+      "text": "01"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/la-mirabelle",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/mount-grand",
+      "text": "02"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/mount-grand",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/the-atlas",
+      "text": "03"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/the-atlas",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "04"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "05"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "06"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/33-clear-water-bay",
+      "text": "07"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/33-clear-water-bay",
+      "text": "了解項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢合適項目\n↗"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCH DIRECTORY"
+    },
+    {
+      "route": "/projects",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/projects",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E4%B8%80%E8%88%AC%E6%96%B0%E7%9B%A4%E6%9F%A5%E8%A9%A2%E3%80%91%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E7%9B%AE%E5%89%8D%E6%9C%89%E5%92%A9%E5%90%88%E9%81%A9%E5%98%85%E6%96%B0%E7%9B%A4%E9%A0%85%E7%9B%AE%EF%BC%8C%E9%BA%BB%E7%85%A9%E4%BD%A0%E5%B9%AB%E6%88%91%E4%BB%8B%E7%B4%B9%E4%B8%80%E4%B8%8B%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢合適項目\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/",
+      "text": "首頁"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E7%91%85%E7%81%A3%20I%20%E5%BA%B7%E5%9F%8E%E8%B7%AF1%E8%99%9F%20%E5%B0%87%E8%BB%8D%E6%BE%B3",
+      "text": "在地圖中查看位置 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://ps.hket.com/article/4097583",
+      "text": "香港經濟日報項目資料 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://www.mtr.com.hk/archive/ch/services/maps/lhp.pdf",
+      "text": "港鐵康城站街道圖 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://www.thelohasmall.com/tch/about-the-lohas",
+      "text": "THE LOHAS 官方介紹 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://www.am730.com.hk/article/1019420",
+      "text": "am730 會所模型報道 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://www.lamirabelle.hk/LM1/sales-info/sales-brochure/",
+      "text": "官方售樓說明書 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/assets/references/la-mirabelle-site-construction-apr-2026.webp",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/assets/la-mirabelle-showflat.jpeg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/assets/la-mirabelle-pool.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/assets/projects/floorplans/la-mirabelle-2b-38a.webp",
+      "text": "檢視高清平面圖 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://www.lamirabelle.hk/LM1/sales-info/sales-brochure/",
+      "text": "發展商官方售樓說明書 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/the-atlas",
+      "text": "九龍 · 油塘\n擎海\nTHE ATLAS\n查看項目資料 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "新界 · 西沙\n西沙\nSIERRA SEA\n查看項目資料 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "新界 · 古洞北\nPARK\nSILICON\n查看項目資料 ↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢最新安排↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nLA MIRABELLE / INFO"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/la-mirabelle",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%B5%B7%E7%91%85%E7%81%A3%20I%20LA%20MIRABELLE%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀24 小時專人跟進｜通常 30 分鐘內回覆"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCHES"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/",
+      "text": "首頁"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E7%BF%B9%E5%B3%AF%20%E5%8C%97%E8%A7%92%20%E5%A0%A1%E5%A3%98%E8%A1%9766%E8%99%9F%20%E5%BB%BA%E8%8F%AF%E8%A1%9757%E8%99%9F",
+      "text": "在地圖中查看位置 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://www.mtr.com.hk/ch/corporate/operations/detail_network.html",
+      "text": "港鐵官方鐵路網絡 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://www.mtr.com.hk/archive/ch/services/routemap.pdf",
+      "text": "港鐵官方路線圖 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://www.fehd.gov.hk/tc_chi/map/market/market_pt.html?mapID=530&type=market",
+      "text": "食環署北角街市資料 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-harbour-north.html",
+      "text": "香港旅遊發展局 Harbour North 資料 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://www.mountgrand.com.hk/gm_cms/uploads/66FortStreet20261118Whole.pdf",
+      "text": "明翹峯官方售樓書 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/assets/projects/mount-grand-reference/tower-1200w.webp",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/assets/projects/showflats/mount-grand-showflat-clean.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/assets/projects/floorplans/mount-grand-standard-floor-p22.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://www.mountgrand.com.hk/gm_cms/uploads/66FortStreet20261118Whole.pdf",
+      "text": "開啟官方售樓說明書 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/the-atlas",
+      "text": "九龍 · 油塘\n擎海\nTHE ATLAS\n查看項目資料 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "九龍 · 紅磡\n映匯\nCHESTER II\n查看項目資料 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "新界 · 古洞北\nPARK\nSILICON\n查看項目資料 ↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢最新安排↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nLA MIRABELLE / INFO"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/mount-grand",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%8E%E7%BF%B9%E5%B3%AF%20MOUNT%20GRAND%E3%80%91%E6%88%91%E6%83%B3%E6%9F%A5%E8%A9%A2%E5%91%A2%E5%80%8B%E9%A0%85%E7%9B%AE%E5%98%85%E8%B3%87%E6%96%99%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀24 小時專人跟進｜通常 30 分鐘內回覆"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCHES"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/",
+      "text": "首頁"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://www.google.com/maps/search/?api=1&query=%E6%93%8E%E6%B5%B7%20THE%20ATLAS%20%E6%9D%B1%E6%BA%90%E8%A1%97%20%E5%B4%87%E8%80%80%E8%A1%97%20%E6%B2%B9%E5%A1%98",
+      "text": "在地圖中查看位置 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://www.theatlas.hk/en/phase2/location",
+      "text": "THE ATLAS 官方第2期位置資訊 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://www.mtr.com.hk/en/customer/services/system_map.html",
+      "text": "港鐵官方系統圖 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://www.theatlas.hk/phase1/the-atlas",
+      "text": "CLUB ATLAS 官方介紹 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://www.theatlas.hk/api/media/file/TheAtlasPhase2-1.pdf",
+      "text": "第2期官方售樓說明書 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/assets/projects/the-atlas-construction-site.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/assets/projects/showflats/the-atlas-phase2-showflat-clean.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/assets/projects/the-atlas-club-impression.webp",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/assets/projects/floorplans/the-atlas-phase2-t2-p36.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://www.theatlas.hk/api/media/file/TheAtlasPhase2-1.pdf",
+      "text": "開啟官方售樓說明書 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約\n↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/mount-grand",
+      "text": "港島 · 北角\n明翹峯\nMOUNT GRAND\n查看項目資料 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "九龍 · 紅磡\n映匯\nCHESTER II\n查看項目資料 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "新界 · 西沙\n西沙\nSIERRA SEA\n查看項目資料 ↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nLA MIRABELLE / INFO"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/the-atlas",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%93%8E%E6%B5%B7%20THE%20ATLAS%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀24 小時專人跟進｜通常 30 分鐘內回覆"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCHES"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/",
+      "text": "首頁"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://www.google.com/maps/search/?api=1&query=SIERRA%20SEA%20%E6%B5%B7%E6%98%A0%E8%B7%AF8%E8%99%9F%20%E8%A5%BF%E6%B2%99",
+      "text": "在地圖中查看位置 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://www.goparksaisha.hk/tc/visit-go-park/transportation/",
+      "text": "GO PARK 官方交通資訊 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://search.kmb.hk/KMBWebSite/?action=routesearch&route=287&lang=zh-hk",
+      "text": "九巴287官方路線頁 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://www.goparksaisha.hk/tc/sports/",
+      "text": "GO PARK 官方運動設施 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://www.sierrasea2c.com.hk/documents.sample/SS2C%20SalesBrochure_20261005_1stExam.pdf",
+      "text": "第2C(2)期官方售樓說明書 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/assets/projects/sierra-sea-building.jpeg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/assets/projects/sierra-sea-showflat.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/assets/projects/sierra-sea-club-photo.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/assets/projects/floorplans/sierra-sea-phase2c2-t1-p38.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/assets/projects/floorplans/sierra-sea-phase2c2-t1-p36.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://www.sierrasea2c.com.hk/documents.sample/SS2C%20SalesBrochure_20261005_1stExam.pdf",
+      "text": "開啟官方售樓說明書 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約\n↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/la-mirabelle",
+      "text": "新界 · 將軍澳\n海瑅灣 I\nLA MIRABELLE\n查看項目資料 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "新界 · 古洞北\nPARK\nSILICON\n查看項目資料 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/33-clear-water-bay",
+      "text": "九龍 · 牛池灣\n33\n清水灣\n查看項目資料 ↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nLA MIRABELLE / INFO"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/sierra-sea",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E8%A5%BF%E6%B2%99%20SIERRA%20SEA%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀24 小時專人跟進｜通常 30 分鐘內回覆"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCHES"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/",
+      "text": "首頁"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://www.google.com/maps/search/?api=1&query=CHESTER%20II%20%E6%98%A0%E5%8C%AF%20%E9%BB%83%E5%9F%94%E8%A1%9728%E8%99%9F%20%E7%B4%85%E7%A3%A1",
+      "text": "在地圖中查看位置 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://www.mtr.com.hk/en/customer/services/system_map.html",
+      "text": "港鐵官方系統圖 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://ps.hket.com/article/4186643",
+      "text": "CHESTER II 項目資料及交通整理 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://www.chestertwo.com.hk/tc/news/chester-ii-6119d7f6/",
+      "text": "官方會所設施公布 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://salesfile.hld.com.hk/SalesBrochure/www.chestertwo.com.hk/PC0047_20260901_20_00.pdf",
+      "text": "官方售樓書第20節 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://www.whampoaworld.com/",
+      "text": "黃埔天地商戶及生活配套 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/assets/projects/chester-ii-building.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/assets/projects/showflats/chester-ii-showflat-clean.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/assets/projects/floorplans/chester-ii-pdf-page14.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/assets/projects/floorplans/chester-ii-pdf-page4.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://salesfile.hld.com.hk/salesbrochure_listview2.asp?pid=www.chestertwo.com.hk",
+      "text": "開啟官方售樓說明書 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約\n↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/the-atlas",
+      "text": "九龍 · 油塘\n擎海\nTHE ATLAS\n查看項目資料 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/mount-grand",
+      "text": "港島 · 北角\n明翹峯\nMOUNT GRAND\n查看項目資料 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "新界 · 古洞北\nPARK\nSILICON\n查看項目資料 ↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nLA MIRABELLE / INFO"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/chester-ii",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90%E6%98%A0%E5%8C%AF%20CHESTER%20II%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀24 小時專人跟進｜通常 30 分鐘內回覆"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCHES"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/",
+      "text": "首頁"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://www.google.com/maps/search/?api=1&query=PALO%20SPRINGS%20%E9%84%89%E6%A2%93%E8%B7%AF23%E8%99%9F%20%E5%8F%A4%E6%B4%9E%E5%8C%97",
+      "text": "在地圖中查看位置 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://www.hyd.gov.hk/tc/our_projects/railway_projects/nol/index.html",
+      "text": "路政署北環線專頁 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://www.mtr.com.hk/en/corporate/projects/northern_link.html",
+      "text": "港鐵北環線項目資料 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://www.palosprings.hk/club/",
+      "text": "PALO SPRINGS 官方會所頁 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://www.palosprings.hk/sales-info/sales-brochure/",
+      "text": "PALO SPRINGS 第2期官方售樓說明書 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/assets/projects/park-silicon-building.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/assets/projects/showflats/park-silicon-phase2-showflat-clean.png",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/assets/projects/park-silicon-pool-impression.webp",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/assets/projects/floorplans/palo-springs-phase2-p27.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://www.palosprings.hk/sales-info/sales-brochure/",
+      "text": "開啟官方售樓說明書 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約\n↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "新界 · 西沙\n西沙\nSIERRA SEA\n查看項目資料 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "九龍 · 紅磡\n映匯\nCHESTER II\n查看項目資料 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/mount-grand",
+      "text": "港島 · 北角\n明翹峯\nMOUNT GRAND\n查看項目資料 ↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nLA MIRABELLE / INFO"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/park-silicon",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9APARK%20SILICON%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%90PARK%20SILICON%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀24 小時專人跟進｜通常 30 分鐘內回覆"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nNEW LAUNCHES"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢\n↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/",
+      "text": "首頁"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/projects",
+      "text": "項目索引"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://www.google.com/maps/search/?api=1&query=33%20Clear%20Water%20Bay%20%E6%B8%85%E6%B0%B4%E7%81%A3%E9%81%9333%E8%99%9F%20%E7%89%9B%E6%B1%A0%E7%81%A3",
+      "text": "在地圖中查看位置 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://33clearwaterbay.com.hk/assets/pdf/sales_brochure/01-33cwb-sales-brochure-20261110-1.pdf",
+      "text": "33清水灣第1期官方售樓說明書 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://www.info.gov.hk/gia/general/202605/14/P2026051400576.htm",
+      "text": "政府批准行人連接方案新聞稿 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://33clearwaterbay.com.hk/assets/pdf/sales_brochure/01-33cwb-sales-brochure-20261110-1.pdf",
+      "text": "33清水灣第1期官方售樓說明書 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://www.kdc.com.hk/eng/hong_kong_property/development_projects.html",
+      "text": "九龍建業項目資料 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/assets/projects/33-clear-water-bay-building.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/assets/projects/showflats/33-clear-water-bay-phase1-showflat-clean.jpg",
+      "text": "按此放大 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/assets/projects/floorplans/33-clear-water-bay-phase1-p30.webp",
+      "text": "按此放大平面圖 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://33clearwaterbay.com.hk/assets/pdf/sales_brochure/01-33cwb-sales-brochure-20261110-1.pdf",
+      "text": "開啟官方售樓說明書 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排\n↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約\n↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢最新安排"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/sierra-sea",
+      "text": "新界 · 西沙\n西沙\nSIERRA SEA\n查看項目資料 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/chester-ii",
+      "text": "九龍 · 紅磡\n映匯\nCHESTER II\n查看項目資料 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/park-silicon",
+      "text": "新界 · 古洞北\nPARK\nSILICON\n查看項目資料 ↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/",
+      "text": "PROPERTY HERO\nLA MIRABELLE / INFO"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "http://localhost:3100/projects",
+      "text": "全港新盤索引"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀\n↗"
+    },
+    {
+      "route": "/33-clear-water-bay",
+      "href": "https://wa.me/85253241737?text=%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AProperty%20Hero%EF%BD%9C%E9%A0%85%E7%9B%AE%EF%BC%9A33%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%9033%20%E6%B8%85%E6%B0%B4%E7%81%A3%E3%80%91%EF%BC%8C%E4%B8%A6%E6%9F%A5%E8%A9%A2%E5%8F%8A%E9%A0%90%E7%B4%84%E5%8F%83%E8%A7%80%E5%AE%89%E6%8E%92%EF%BC%8C%E8%AC%9D%E8%AC%9D%E3%80%82",
+      "text": "WhatsApp 查詢及預約參觀24 小時專人跟進｜通常 30 分鐘內回覆"
+    }
+  ],
+  "internal_link_failures": [],
+  "external_link_failures": [],
+  "unlabeled_links": [],
+  "empty_href_links": [],
+  "disabled_anchor_placeholders": [
+    {
+      "route": "/",
+      "text": "WhatsApp 開啟查詢",
+      "tabindex": "-1"
+    },
+    {
+      "route": "/projects",
+      "text": "WhatsApp 開啟查詢",
+      "tabindex": "-1"
+    }
+  ],
+  "table_findings": [],
+  "table_overflows": [],
+  "broken_images": [],
+  "missing_alt_images": [],
+  "horizontal_overflow": [],
+  "price_amount_matches": [],
+  "price_promo_word_matches": [],
+  "faq_price_word_matches": [],
+  "wrong_whatsapp_numbers": [],
+  "jsonld_parse_errors": [],
+  "duplicate_ids": []
+}

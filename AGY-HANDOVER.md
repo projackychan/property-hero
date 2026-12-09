@@ -146,3 +146,16 @@ npm run release      # 只有所有公開素材權利明確核准後才可通過
 - 素材權利登記 414 項、351 引用、405 項仍 pending/restricted、9 項 release-eligible；release gate 實測拒絕 release，沒有建立 `dist-release/`。33 清水灣 A／B／D 示範單位映射仍待核。
 - The Atlas 官方頁曾短暫 timeout，後續 HEAD／GET 回 200，最後一次全站連結 QA 為 0 外部失敗。專案沒有 `.git` metadata；本輪不提交、不推送、不發布，`publishing.auto_publish=false` 保持不變。
 - 最終總報告、QA JSON、27 張截圖、九份 Lighthouse JSON、重跑腳本、SHA-256 及 ZIP checkpoint 位於 `checkpoints/task7-final-2026-12-08/`；以其中 `FINAL-REPORT.md` 為本輪最終驗收摘要。
+
+
+## Task 9：最終驗收及 AGY 交接（2026-12-09）
+
+- 最終 Preview 來源仍是 Vite 6 + 原生 JavaScript／CSS。修正詳情頁共用 WhatsApp CTA，移除可見的價單、價格、付款安排及電話查詢字眼；按鈕統一顯示「WhatsApp 查詢最新安排」，預填仍帶來源網站及對應項目。
+- 最新瀏覽器驗收涵蓋九條路由：`/`、`/projects`、`/la-mirabelle`、`/mount-grand`、`/the-atlas`、`/sierra-sea`、`/chester-ii`、`/park-silicon`、`/33-clear-water-bay`，全部 HTTP 200。249 個實際連結元素的內部／外部失敗均為 0；另有 2 個選盤器停用佔位 anchor 尚未選項時沒有目的地。沒有無標籤連結或其他空 href。
+- 九頁合計檢查 79 個 WhatsApp 連結，號碼均為 `85253241737`，預填均以 `【來源：Property Hero｜項目：〈項目名〉】` 起首，並有 WhatsApp 圖示及可見文字；錯誤號碼、缺標記或價格字眼均為 0。選盤器 14 個選項、兩個預約表格流程、七個詳情頁手機固定 CTA 全部通過；`tel:` 連結為 0。
+- 全頁捲動觸發延遲載入後，九頁共 80 個 `<img>` 元素；73 個有來源的圖片元素成功載入，另 7 個是詳情頁內預設隱藏、開啟燈箱時才指定來源的圖片槽。可見空圖片或破圖、缺 alt、console error、page error、失敗網絡請求及 375／768／1280px 水平溢出均為 0。九頁截圖保留於 Task 9 checkpoint ZIP；GitHub 內 QA JSON 位於 `reports/task9-final-2026-12-09/`。
+- 可見頁面文字、FAQ、WhatsApp 預填及編譯後 Preview 均未發現價格／價單／付款字眼或實際價格格式；價格金額匹配為 0。素材權利登記維持 414 項、351 引用、405 項 pending/restricted、9 項 release-eligible；圖片再用權仍按第三節的逐項狀態處理。
+- `npm run check`、`npm run build`、`npm run check:build`、`node --check src/main.js` 及 `node --check vite.config.js` 通過。最後一項 `git diff --check` 於 GitHub inspection clone 驗證；主工作副本本身沒有 `.git` metadata。
+- `publishing.auto_publish` 的最新平台值本輪未能獨立查證：WebDev `GET config` 回覆 `not_attached`，本輪 session config 也沒有 publishing 欄位。Task 7 handover 曾記錄 `false`；本輪沒有改動此設定。Task 9 源碼及交接文件以一般方式同步到 GitHub `main`；此操作沒有發布網站，也沒有 force-push。要在 AGY 接手前由已綁定的 WebDev 專案重新確認設定。
+- 未解事項保持不變：33 清水灣示範單位 A／B／D 戶型對應仍待核；405 項素材展示權仍 pending/restricted，未獲確認的素材只可用於 Preview。不要把本輪 QA 通過解讀為素材授權已取得，亦不要嘗試 release build 或正式發布。
+- 本輪最終驗收報告位於 `FINAL-REPORT-2026-12-09.md`，QA JSON 位於 `reports/task9-final-2026-12-09/`。完整源碼快照、重跑腳本、截圖、雜湊清單及 ZIP 交接包保存在本地 Task 9 checkpoint。
