@@ -1,6 +1,6 @@
 # Property Hero — AGY 交接文件
 
-**交接日期：** 2026-12-06
+**交接日期：** 2026-12-10
 **交接自：** Muse（一次性改善批次）→ AGY（Antigravity，之後全權管理新增及優化）
 **網站：** Property Hero（property-showflat.com）— 香港一手新盤導流網站
 **技術：** Vite 6 + 原生 JavaScript + 原生 CSS（冇框架、冇後台）。保留呢個架構，除非 Boss 明確要求重構（見 `AGENTS.md`）。
@@ -10,7 +10,7 @@
 
 ## 一、Boss 的長期規則（最重要，唔可以違反）
 
-1. **全站唔顯示價錢。** 唔加售價、呎價、入場價、價錢快照、按價錢篩選、供款／按揭計算機。原因：香港一手盤價錢展示牽涉大量監管問題，Boss 明確決定不顯示。頁面被問到價錢時，沿用現有 FAQ 寫法：引導客人以發展商最新價單及銷售安排為準、WhatsApp 查詢。
+1. **詳情頁不刊任何樓盤實際價格。** 不展示實際售價、呎價、入場價、折扣或付款金額，不按價格篩選。A3 是明確例外：只提供由訪客自行輸入全部假設值的按揭試算；不得預填或暗示任何項目的實際售價，輸入不得保存或傳送。價單／付款計劃查詢導向 WhatsApp，並以發展商最新文件為準。
 2. **所有 WhatsApp／電話 CTA 必須用 +852 5324 1737**（WhatsApp URL 數字：`85253241737`）。程式內集中在 `src/main.js` 的 `whatsappNumber` 常數，唔好散寫。
 3. **新增樓盤前必須核實廣告物業編號**，並以至少兩個公開物業／代理來源交叉核對；唔好把中介平台的 Ref no. 當成物業編號（完整流程見 `skills/add-new-property-project/SKILL.md`）。
 4. **圖片授權未確認，唔好當已授權。** 詳見第三節。官方來源 ≠ 開放再用授權；效果圖、合成圖、施工照、示範單位、地段參考圖唔可以冒稱落成實景；所有公開圖片保留「公開圖片／僅供參考」標示及頁尾免責聲明。
@@ -159,3 +159,17 @@ npm run release      # 只有所有公開素材權利明確核准後才可通過
 - `publishing.auto_publish` 的最新平台值本輪未能獨立查證：WebDev `GET config` 回覆 `not_attached`，本輪 session config 也沒有 publishing 欄位。Task 7 handover 曾記錄 `false`；本輪沒有改動此設定。Task 9 源碼及交接文件以一般方式同步到 GitHub `main`；此操作沒有發布網站，也沒有 force-push。要在 AGY 接手前由已綁定的 WebDev 專案重新確認設定。
 - 未解事項保持不變：33 清水灣示範單位 A／B／D 戶型對應仍待核；405 項素材展示權仍 pending/restricted，未獲確認的素材只可用於 Preview。不要把本輪 QA 通過解讀為素材授權已取得，亦不要嘗試 release build 或正式發布。
 - 本輪最終驗收報告位於 `FINAL-REPORT-2026-12-09.md`，QA JSON 位於 `reports/task9-final-2026-12-09/`。完整源碼快照、重跑腳本、截圖、雜湊清單及 ZIP 交接包保存在本地 Task 9 checkpoint。
+
+
+## Advanced A：詳情頁深化（2026-12-10）
+
+- A1 銷售時間軸、A2 官方文件中心及 A3 使用者自填假設式按揭試算已完成；A5 開售分析、A6 人工提醒與 PDF 資源、A7 信任／合規欄位及 A8 七盤 SEO／結構化資料亦已完成。每項獨立驗收報告及源碼快照位於 `checkpoints/advanced-a-2026-12-10/A1-sales-timeline/`、`A2-document-center/`、`A3-mortgage-estimator/`、`A5-opening-analysis/`、`A6-lead-magnets/`、`A7-trust-compliance/`、`A8-seo-schema/`。A4 不在本次要求內。
+- A3 欄位不預填任何值、不存入 localStorage 或傳送至伺服器；只根據當次頁面輸入估算月供、首期及一般住宅從價印花稅。這項試算不構成任何項目的實際售價展示。
+- A5 同區二手呎價因全站禁價規則不展示，改列有來源的二手成交活動觀察；口徑不足時不作趨勢判讀。交通時間沒有可核實分鐘資料時會直接註明未核實。
+- A6 WhatsApp 提醒由訪客主動送出查詢後人工跟進；網站沒有後端訂閱、集中收集或自動發送提醒。兩份 PDF 位於 `public/downloads/`。
+- A7 牌照、SPOB、公司名稱及廣告日期欄位維持空白，待負責人提供；個別 SRPE 專頁未核實時只連官方搜尋入口。
+- A8 關鍵字限於七盤名稱及「盤名＋價單／入票／平面圖／開售」；JSON-LD 包含 `Event` 與 `RealEstateAgent`，不填未顯示的價格欄位。
+- 本輪未發布網站、未推送 GitHub、未改 `publishing.auto_publish`。該設定仍按 Task 9 記錄由已綁定 WebDev 專案另行核實；圖片再用權仍未確認，33 清水灣 A／B／D 示範單位映射亦待核，不要將 Preview 素材當作已獲公開展示權。
+- 最終瀏覽器 QA 曾發現海瑅灣 I 與明翹峯獨立 renderer 把 WhatsApp URL 字串誤當 callback 傳入 Advanced A 元件；已改為傳入 `whatsappLink` 函式，最小重現、七盤 renderer 測試與海瑅灣 I 瀏覽器回歸均通過。之後改動 `advancedProjectSectionsMarkup()` 參數時，請同時檢查三種 renderer 呼叫點。
+- 最終驗收：`npm run check`、`npm run build`、`npm run check:build`、四個 JS 語法檢查及 `git diff --check` 通過；9 路由檢查通過，七個 checkpoint 的 `main.js` 快照均與修正版一致。明翹峯瀏覽器回歸確認六個 Advanced A 區塊、9 個合規 WhatsApp 連結、A3 空白／試算／清除且不改 localStorage、空白合規欄位及無價格 JSON-LD；兩份 PDF 回應 200。完整摘要見 `checkpoints/advanced-a-2026-12-10/FINAL-REPORT.md`。
+- 自動發布設定本輪未更改；Task 9 記錄其值未能由未連接的 WebDev 專案獨立查證。AGY 接手後須於已連接專案確認 `publishing.auto_publish=false`。本輪沒有發布或推送 GitHub。

@@ -963,3 +963,73 @@ body:has(.property-detail-main) .site-header{color:var(--ink);background:rgba(va
   .mobile-cta{flex-direction:column;gap:3px;min-height:68px}
   .mobile-cta small{font-size:10px;line-height:1.2}
 }
+
+
+/* Advanced A project detail modules */
+.advanced-section{scroll-margin-top:88px;background:var(--paper)}
+.advanced-section .section-inner{width:min(1160px,calc(100% - 64px));margin-inline:auto;padding-block:clamp(58px,8vw,104px)}
+.advanced-section .section-title{margin:8px 0 16px;font:600 clamp(30px,4vw,52px)/1.15 var(--serif);color:var(--ink)}
+.advanced-section .section-title em{font-style:normal;color:var(--sea-text)}
+.advanced-intro{max-width:820px;color:var(--muted);font-size:15px;line-height:1.8}
+.advanced-heading-row{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
+.sale-status-badge{display:inline-flex;flex:none;align-items:center;justify-content:center;min-height:40px;padding:8px 15px;border:1px solid currentColor;border-radius:99px;background:var(--white);font-size:13px;font-weight:700}
+.sale-status-selling{color:#145947}.sale-status-upcoming{color:#725116}.sale-status-expired,.sale-status-unknown,.sale-status-sold-out{color:#5b5550}
+.sale-timeline{position:relative;display:grid;gap:0;max-width:880px;margin:36px 0;padding:0;list-style:none}
+.sale-timeline-item{position:relative;display:grid;grid-template-columns:minmax(145px,210px) 1fr;gap:20px;padding:0 0 25px 24px;border-left:2px solid rgba(var(--ink-rgb),.2)}
+.sale-timeline-item::before{position:absolute;top:6px;left:-6px;width:10px;height:10px;border:2px solid var(--paper);border-radius:50%;background:var(--sea-text);content:""}
+.sale-timeline-item time{font-size:13px;font-variant-numeric:tabular-nums;color:var(--sea-text)}
+.sale-timeline-item strong{font-size:15px;color:var(--ink)}.sale-timeline-item p{margin:4px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
+.advanced-sources,.chart-sources{display:flex;flex-wrap:wrap;align-items:center;gap:9px 16px;margin-top:22px;padding-top:17px;border-top:1px solid rgba(var(--ink-rgb),.14);font-size:12px;line-height:1.6;color:var(--muted)}
+.advanced-sources strong,.chart-sources strong{width:100%;color:var(--ink);font-size:12px}
+.advanced-sources a,.chart-sources a,.text-link{color:var(--sea-text);text-underline-offset:3px}
+.advanced-sources a:hover,.chart-sources a:hover,.text-link:hover{text-decoration-thickness:2px}
+.document-center-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.document-center-grid article{display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-width:0;padding:22px;border:1px solid rgba(var(--ink-rgb),.16);background:var(--white)}
+.document-center-grid h3{margin:0 0 3px;font:600 19px/1.35 var(--serif);color:var(--ink)}
+.document-center-grid a{font-size:14px;font-weight:600;color:var(--sea-text);text-underline-offset:3px;overflow-wrap:anywhere}
+.document-center-grid p,.document-pending{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+.mortgage-form{max-width:900px;margin-top:26px;padding:clamp(20px,4vw,36px);border:1px solid rgba(var(--ink-rgb),.18);background:var(--white)}
+.mortgage-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.mortgage-form input{width:100%;min-height:48px;padding:10px 12px;border:1px solid #637674;border-radius:2px;background:#fff;color:var(--ink);font:inherit}
+.mortgage-form input:focus-visible,.mortgage-actions button:focus-visible,.advanced-section a:focus-visible{outline:3px solid #245f61;outline-offset:3px}
+.mortgage-form input[aria-invalid="true"]{border:2px solid #a22b2b}
+.mortgage-form .form-field label{display:block;margin-bottom:7px;font-size:14px;font-weight:600;color:var(--ink)}
+.mortgage-form .form-note{margin:10px 0;color:var(--muted);font-size:12px;line-height:1.6}
+.mortgage-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.mortgage-error{margin:14px 0 0;color:#8b1f1f;font-weight:700}
+.mortgage-results{margin-top:22px;padding:20px;border-left:3px solid var(--sand);background:var(--sea-mist)}
+.mortgage-results[hidden],.mortgage-error[hidden]{display:none!important}
+.mortgage-results h3{margin:0 0 12px;font:600 22px/1.3 var(--serif)}
+.mortgage-results dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.mortgage-results dl>div{padding:12px;background:var(--white)}
+.mortgage-results dt{font-size:12px;color:var(--muted)}.mortgage-results dd{margin:6px 0 0;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.mortgage-results>p{margin:15px 0 0;color:var(--muted);font-size:12px;line-height:1.7}
+.analysis-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;margin-top:30px;align-items:start}
+.supply-chart-figure{margin:0;padding:24px;border:1px solid rgba(var(--ink-rgb),.15);background:var(--white)}
+.supply-chart-figure figcaption{font:600 20px/1.4 var(--serif);color:var(--ink)}
+.supply-chart{display:grid;gap:12px;margin:20px 0 0;padding:0;list-style:none}
+.supply-chart li{display:grid;grid-template-columns:minmax(68px,95px) 1fr auto;gap:10px;align-items:center;font-size:12px}
+.chart-period{color:var(--muted)}.chart-track{height:14px;overflow:hidden;border-radius:2px;background:#e5e9e6}.chart-track>span{display:block;height:100%;background:var(--sea-text)}
+.chart-value{min-width:50px;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.chart-unit,.chart-note,.chart-unavailable{color:var(--muted);font-size:12px;line-height:1.65}.chart-note{margin-bottom:0}.chart-sources{align-items:flex-start}
+.analysis-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.analysis-evidence-card{padding:17px 18px;border:1px solid rgba(var(--ink-rgb),.13);background:rgba(255,255,255,.82)}
+.analysis-evidence-card h3{margin:0 0 8px;font:600 17px/1.35 var(--serif);color:var(--ink)}.analysis-evidence-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.75}
+.lead-magnet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.lead-magnet-grid article{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:23px;border:1px solid rgba(var(--ink-rgb),.15);background:var(--white)}
+.lead-magnet-number{color:var(--sea-text);font-size:12px;font-weight:700;letter-spacing:.1em}.lead-magnet-grid h3{margin:13px 0 8px;font:600 20px/1.3 var(--serif);color:var(--ink)}.lead-magnet-grid p{flex:1;margin:0 0 18px;color:var(--muted);font-size:13px;line-height:1.7}
+.lead-magnet-grid .button{min-height:46px;gap:8px}.lead-magnet-grid small{display:block;margin-top:10px;color:var(--muted);font-size:11px;line-height:1.6}
+.lead-download-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--sea-text);font-size:14px;font-weight:700;text-underline-offset:4px}
+.trust-panel{margin-top:26px;padding:clamp(22px,4vw,38px);border:1px solid rgba(var(--ink-rgb),.16);background:var(--white)}
+.trust-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 26px;margin:0}
+.trust-field dt{margin-bottom:8px;color:var(--muted);font-size:12px}.trust-field dd{min-height:25px;margin:0;color:var(--ink);font-size:14px}
+.trust-empty-line{display:block;width:min(100%,240px);height:21px;border-bottom:1px solid rgba(var(--ink-rgb),.4)}
+.trust-disclaimer{margin:26px 0 8px;padding:16px 18px;border-left:3px solid var(--sand);background:var(--sea-mist);font-weight:700;color:var(--ink)}
+.trust-note{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.sale-status-followup{display:flex;align-items:center;flex-wrap:wrap;gap:14px 20px;margin:24px 0;padding:20px;border:1px solid rgba(var(--ink-rgb),.16);background:var(--white)}
+.sale-status-followup>div{flex:1 1 320px}.sale-status-followup strong{color:var(--ink)}.sale-status-followup p{margin:5px 0 0;color:var(--muted);font-size:13px;line-height:1.7}.sale-status-followup p a{color:var(--sea-text);text-underline-offset:3px}
+.sale-status-followup .button{min-height:44px;gap:8px}.is-status-unverified{border:1px solid currentColor!important;background:transparent!important;color:var(--ink)!important;box-shadow:none!important}
+.hero-detail .is-status-unverified,.detail-project-hero .is-status-unverified{color:var(--cream)!important;border-color:rgba(var(--white-rgb),.78)!important}
+@media(max-width:850px){.analysis-layout{grid-template-columns:1fr}.lead-magnet-grid{grid-template-columns:1fr 1fr}.trust-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.advanced-section .section-inner{width:calc(100% - 36px);padding-block:54px}.advanced-heading-row{flex-direction:column;gap:12px}.sale-timeline-item{grid-template-columns:1fr;gap:4px;padding-left:18px}.document-center-grid,.mortgage-fields,.analysis-evidence-grid,.lead-magnet-grid{grid-template-columns:1fr}.mortgage-results dl{grid-template-columns:1fr}.mortgage-actions{flex-direction:column}.mortgage-actions .button{width:100%}.trust-fields{grid-template-columns:1fr 1fr;gap:16px 12px}.supply-chart-figure{padding:18px}.supply-chart li{grid-template-columns:minmax(65px,80px) 1fr auto;gap:7px}.sale-status-followup{align-items:stretch;flex-direction:column}.sale-status-followup .button{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.advanced-section *{scroll-behavior:auto!important;transition-duration:.01ms!important}}
